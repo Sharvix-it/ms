@@ -33,9 +33,12 @@
         ['#7c3aed', '#ec4899'], ['#312e81', '#7c3aed'], ['#581c87', '#a78bfa']
     ];
     const hash = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const coverDimensions = {"assets/images/blog/saas-dashboard-design-mistakes-og.jpg":[1200,675],"assets/images/blog/how-to-choose-mlm-software-company.jpg":[1671,941],"assets/images/blog/saas-dashboard-design-mistakes.jpg":[1672,941],"assets/images/blog/ai-website-builder-vs-designer.jpg":[1672,941],"assets/images/blog/professional-social-media-management-for-businesses.jpg":[1599,900],"assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.png":[1672,941],"assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.webp":[1672,941],"assets/images/blog/website-development-cost-india-2027.svg":[896,504]};
     const coverHTML = (p, big) => {
         if (p.cover) {
-            return `<div class="b-cover"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt || p.title)}" loading="lazy"></div>`;
+            const size = p.coverWidth && p.coverHeight ? [Number(p.coverWidth),Number(p.coverHeight)] : coverDimensions[p.cover];
+            const dimensions = size && size.every(n=>Number.isFinite(n)&&n>0) ? `width="${size[0]}" height="${size[1]}"` : '';
+            return `<div class="b-cover"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt || p.title)}" ${dimensions} ${big ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></div>`;
         }
         const [c1, c2] = PALETTES[hash(p.slug) % PALETTES.length];
         return `<div class="b-cover b-cover-auto" style="--c1:${c1};--c2:${c2}">
@@ -46,16 +49,15 @@
     };
 
     const metaHTML = p => `
-        <span>${ICONS.cal}${formatDate(p.date)}</span>
+        <span>${ICONS.cal}<time datetime="${esc(p.date)}">${formatDate(p.date)}</time></span>
         <span>${ICONS.clock}${readTime(p.content)}</span>`;
 
     const cardHTML = p => `
         <article class="b-card">
-            <a href="${postUrl(p)}" class="b-card-link" aria-label="${esc(p.title)}"></a>
             ${coverHTML(p)}
             <div class="b-card-body">
                 <span class="b-cat">${esc(p.category)}</span>
-                <h3>${esc(p.title)}</h3>
+                <h3><a href="${esc(postUrl(p))}" class="b-card-link">${esc(p.title)}</a></h3>
                 <p>${esc(p.excerpt)}</p>
                 <div class="b-meta">${metaHTML(p)}</div>
             </div>
@@ -66,6 +68,7 @@
        BLOG LIST PAGE
        ===================================================== */
     if (page === 'blog-list') {
+        if (!POSTS.length) return; // Preserve static links and cards if enhancement data fails to load.
         const params = new URLSearchParams(location.search);
         let activeCat = params.get('category') || 'All';
         let query = '';
@@ -99,12 +102,11 @@
                 const f = filtered[0];
                 featuredEl.hidden = false;
                 featuredEl.innerHTML = `
-                    <a href="${postUrl(f)}" class="b-featured-link" aria-label="${esc(f.title)}"></a>
                     ${coverHTML(f, true)}
                     <div class="b-featured-body">
                         <span class="b-new">Latest</span>
                         <span class="b-cat">${esc(f.category)}</span>
-                        <h2>${esc(f.title)}</h2>
+                        <h2><a href="${esc(postUrl(f))}" class="b-featured-link">${esc(f.title)}</a></h2>
                         <p>${esc(f.excerpt)}</p>
                         <div class="b-meta">${metaHTML(f)}</div>
                         <span class="b-read">Read article ${ICONS.arrow}</span>
@@ -155,6 +157,7 @@
         const notFound = document.getElementById('postNotFound');
 
         if (!post) {
+            if (isStatic) return; // Keep server-delivered article visible if its enhancement data is unavailable.
             root.hidden = true;
             notFound.hidden = false;
             document.title = 'Article not found | Mangat Singh';

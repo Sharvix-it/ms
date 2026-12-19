@@ -346,3 +346,10 @@
 .legal-wrap { padding: 50px 0 90px; }
 .b-prose.legal { max-width: 780px; }
 .b-prose.legal li + li { margin-top: .5em; }
+
+/* Descriptive, crawlable card links; whole-card click target survives progressive enhancement. */
+.b-card-link,.b-featured-link{position:static;inset:auto;z-index:auto;color:inherit;text-decoration:none}
+.b-card-link::after,.b-featured-link::after{content:"";position:absolute;inset:0;z-index:2}
+.b-card-link:focus-visible::after,.b-featured-link:focus-visible::after{outline:3px solid var(--primary);outline-offset:-3px;border-radius:inherit}
+.b-post-by strong a,.b-author-box strong a{color:inherit;text-decoration:underline;text-decoration-color:#a88be5;text-underline-offset:3px}
+.seo-related-guides{margin-top:2rem;padding-top:1rem;border-top:1px solid #ece6fa}

@@ -39,3 +39,10 @@ Website kisi aur address par live ho to in files mein address badal dena:
 - **Blog ka apna SEO page:** `python3 tools/blog-pages/make_post_page.py <slug>`
   Ye `<slug>.html` page, share image (`assets/images/blog/<slug>-og.jpg`), blog-data.js mein `url`
   aur sitemap.xml ka link, sab apne aap bana deta hai. Post edit karne ke baad dobara chala do.
+
+
+## SEO publishing (important)
+- Naye articles ke liye hamesha dedicated `<slug>.html` page generate karein; legacy `blog-detail.html?post=...` noindex hai.
+- Generator title, canonical, indexable robots, author + article + breadcrumb schema, share image, sitemap aur **server-rendered blog listing** refresh karta hai. Content ke andar relevant service / original project links manually add karein.
+- Post data mein coverWidth aur coverHeight de sakte hain, especially SVG cover ke liye. Published date genuine rakhein; dateModified sirf meaningful content revision par update karein.
+- Publish se pehle `python3 tools/seo/audit.py` run karein. Targets: `tools/seo/KEYWORD-MAP.md`.

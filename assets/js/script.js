@@ -69,6 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
             obs.unobserve(el);
         });
     }, { threshold: 0.15 });
+    document.documentElement.classList.add("reveal-ready");
     revealEls.forEach(el => revealer.observe(el));
     // safety net: never leave content hidden if the observer does not fire (slow devices, crawlers)
     setTimeout(() => revealEls.forEach(el => el.classList.add('in')), 2500);

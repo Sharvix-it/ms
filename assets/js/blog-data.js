@@ -53,7 +53,7 @@ window.BLOG_POSTS = [
         category: "Mobile App Design",
         tags: ["Mobile Apps", "UI/UX", "India", "2027", "Pricing"],
         date: "2026-12-01",
-        cover: "assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.png",
+        cover: "assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.webp",
         coverAlt: "Mobile App UI/UX Design Cost in India 2027 — Mangat Singh UI/UX Designer",
         url: "mobile-app-ui-ux-design-cost-india-2027.html",
         author: "Mangat Singh",
