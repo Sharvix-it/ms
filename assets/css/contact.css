@@ -72,3 +72,12 @@
 @media(max-width: 760px) { .contact-hero { min-height: 285px; background-position: 65% center; } .contact-hero::before { background: linear-gradient(90deg,rgba(20,5,38,.88) 0%,rgba(24,7,45,.7) 60%,rgba(20,5,38,.15) 100%); } .contact-hero h1 { max-width: 460px; letter-spacing: -.8px; } .contact-hero p { max-width: 380px; } .contact-content { padding: 35px 0 48px; } .contact-section-head { margin-bottom: 25px; } .contact-layout { grid-template-columns: 1fr; } .contact-form-card { border-radius: 17px; } .contact-side { grid-template-columns: 1fr; } .contact-info-card,.contact-office-card { border-radius: 17px; } .contact-info-card { padding: 22px 21px 5px; } .contact-office-copy { padding: 22px 21px 17px; } .contact-map-frame iframe { height: 245px; } }
 @media(max-width: 520px) { .contact-hero h1 { font-size: 31px; } .contact-hero p { font-size: 13px; } .contact-hero-inner { padding: 32px 0; } .contact-crumb { margin-bottom: 16px; } .contact-fields { grid-template-columns: minmax(0,1fr); gap: 15px; } .contact-form-card { padding: 20px; } .contact-card-head { margin-bottom: 20px; } .contact-card-head h3 { font-size: 20px; } .contact-submit { width: 100%; } .contact-method { grid-template-columns: 38px minmax(0,1fr) 16px; gap: 11px; } .contact-method-icon, .contact-location-icon { width: 38px; height: 38px; } .contact-confirmation { padding: 48px 0; } }
 @media(prefers-reduced-motion: reduce) { .contact-page *, .contact-page *::before, .contact-page *::after { scroll-behavior: auto !important; transition-duration: 0s !important; animation-duration: 0.01ms !important; } }
+/* Honest submission progress and recoverable error states. */
+.contact-form-status { margin: 0 0 14px; padding: 12px 14px; color: var(--muted); background: var(--bg-soft); border-radius: 10px; font-size: 13px; line-height: 1.55; }
+.contact-form-status[hidden], .contact-native-submit[hidden] { display: none !important; }
+.contact-form-status[data-kind="error"] { color: #9f1239; background: #fff1f2; border: 1px solid #fecdd3; }
+.contact-form-status[data-kind="success"] { color: #14532d; background: #f0fdf4; border: 1px solid #bbf7d0; }
+.contact-submit:disabled { cursor: wait; opacity: .72; transform: none; }
+.contact-native-submit { margin-left: 8px; font-size: 12px; padding: 12px 16px; }
+.contact-confirmation-card p strong { display: block; color: var(--primary-dark); margin-top: 10px; }
+@media(max-width: 520px) { .contact-native-submit { margin: 10px 0 0; width: 100%; justify-content: center; } }

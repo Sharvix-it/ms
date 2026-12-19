@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;family=Mr+Dafoe&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css?v=29">
-    <link rel="stylesheet" href="assets/css/contact.css?v=1">
+    <link rel="stylesheet" href="assets/css/contact.css?v=2">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"ContactPage","name":"Discuss your project – Mangat Singh","description":"Discuss your next UI/UX design, website, mobile app, product design or social media project with Mangat Singh at SHARVIX Studio in Mohali, Punjab.","url":"https://ms.primeznews.com/contact.html","mainEntity":{"@type":"ProfessionalService","name":"SHARVIX Studio","address":{"@type":"PostalAddress","streetAddress":"Plot No. i9, IT City Road, Sector 83, JLPL Industrial Area","addressLocality":"Sahibzada Ajit Singh Nagar","addressRegion":"Punjab","postalCode":"140306","addressCountry":"IN"}}}
     </script>
@@ -62,7 +62,7 @@
                             <svg viewBox="0 0 24 24" class="ico-xs"><path d="m6 9 6 6 6-6"/></svg>
                         </a>
                         <ul class="dropdown">
-                            <li><a href="index.html#services">UI/UX Design</a></li>
+                            <li><a href="ui-ux-design.html">UI/UX Design</a></li>
                             <li><a href="index.html#services">Product Design</a></li>
                             <li><a href="index.html#services">Web Design &amp; Development</a></li>
                             <li><a href="index.html#services">Mobile App Design</a></li>
@@ -112,6 +112,7 @@
                         <input type="hidden" name="_subject" value="New Project Discussion – ms.primeznews.com">
                         <input type="hidden" name="_template" value="table">
                         <input type="hidden" name="_next" value="https://ms.primeznews.com/contact-thank-you.html">
+                        <input type="hidden" name="_url" value="https://ms.primeznews.com/contact.html">
                         <div class="contact-honeypot" aria-hidden="true"><label for="contact-trap">Leave this blank</label><input id="contact-trap" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
                         <div class="contact-fields">
                             <div class="contact-field"><label for="enquiry-name">Full Name <span>*</span></label><input id="enquiry-name" name="name" type="text" placeholder="Enter your full name" autocomplete="name" required maxlength="120"></div>
@@ -123,7 +124,9 @@
                             <div class="contact-field contact-field-wide"><label for="enquiry-message">Project Details <span>*</span></label><textarea id="enquiry-message" name="message" rows="5" placeholder="Tell us about your project, goals and timeline..." required maxlength="5000"></textarea></div>
                         </div>
                         <p class="contact-form-note">By submitting, you agree that we may use your details to respond to your enquiry. Submissions are delivered via FormSubmit. Read our <a href="privacy.html">Privacy Policy</a>.</p>
-                        <button class="btn btn-primary contact-submit" type="submit">Send Enquiry <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg></button>
+                        <p id="enquiry-status" class="contact-form-status" role="status" aria-live="polite" hidden></p>
+                        <button class="btn btn-primary contact-submit" type="submit" id="enquiry-submit">Send Enquiry <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg></button>
+                    <button class="btn btn-outline contact-native-submit" type="button" id="enquiry-native" hidden>Try standard submission</button>
                     </form>
                 </div>
                 <aside class="contact-side" aria-label="Contact information and office location">
@@ -179,7 +182,7 @@
                 </div>
                 <div class="footer-col">
                     <h4>Services</h4>
-                    <a href="index.html#services">UI/UX Design</a>
+                    <a href="ui-ux-design.html">UI/UX Design</a>
                     <a href="index.html#services">Product Design</a>
                     <a href="index.html#services">Web Development</a>
                     <a href="index.html#services">Mobile App Design</a>
@@ -228,5 +231,6 @@
         </a>
     </footer>
     <script src="assets/js/script.js?v=28"></script>
+    <script src="assets/js/contact-form.js?v=1"></script>
 </body>
 </html>
