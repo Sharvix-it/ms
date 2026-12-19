@@ -1,0 +1,5 @@
+/* Personal portfolio service navigation and process layout. */
+.footer-logo strong{white-space:normal}
+.dropdown{min-width:260px;max-height:min(70vh,550px);overflow-y:auto}
+.studio-process{margin:1rem 0;padding-left:1.4rem;display:grid;gap:.8rem}
+@media(max-width:960px){.dropdown{min-width:0;max-height:none;overflow:visible}}

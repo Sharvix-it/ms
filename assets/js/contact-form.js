@@ -59,7 +59,7 @@
         show('Sending your project enquiry. Please wait…','pending');
         timer = window.setTimeout(() => {
             finish();
-            show('We could not confirm the result yet. Please try standard submission below or contact us on WhatsApp. Repeating the same enquiry shortly is protected against duplicates.','error');
+            show('We could not confirm the result yet. Please try standard submission below or contact me on WhatsApp. Repeating the same enquiry shortly is protected against duplicates.','error');
             nativeButton.hidden = false;
         },45000);
         // Allow the browser's native, cross-origin POST; no CORS-dependent fetch.
@@ -77,7 +77,7 @@
             show('Thank you! Your enquiry has been submitted. Redirecting…','success');
             window.location.assign('contact-thank-you.html');
         } else {
-            show('We could not send your enquiry. Please verify your details, try standard submission, or contact us on WhatsApp.','error');
+            show('We could not send your enquiry. Please verify your details, try standard submission, or contact me on WhatsApp.','error');
             nativeButton.hidden = false;
         }
     });
