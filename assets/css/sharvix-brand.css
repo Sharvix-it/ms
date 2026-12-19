@@ -1,0 +1,7 @@
+/* SHARVIX Studio company wordmark and expanded services */
+.studio-wordmark{display:inline-flex;flex-direction:column;line-height:1.06;font-family:Poppins,sans-serif;font-size:clamp(17px,1.7vw,25px);font-weight:800;letter-spacing:.035em;color:#5124a4;white-space:nowrap}
+.studio-wordmark span{font-size:.55em;font-weight:600;letter-spacing:.18em;color:var(--dark,#21133c);margin-top:3px;text-transform:uppercase}
+.footer-logo strong{white-space:normal}
+.dropdown{min-width:260px;max-height:min(70vh,550px);overflow-y:auto}
+.studio-process{margin:1rem 0;padding-left:1.4rem;display:grid;gap:.8rem}
+@media(max-width:960px){.dropdown{min-width:0;max-height:none;overflow:visible}}

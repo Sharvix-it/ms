@@ -157,13 +157,13 @@
         if (!post) {
             root.hidden = true;
             notFound.hidden = false;
-            document.title = 'Article not found | Mangat Singh';
+            document.title = 'Article not found | SHARVIX Studio';
             return;
         }
 
         if (!isStatic) {
         // SEO basics
-        document.title = `${post.title} | Mangat Singh Blog`;
+        document.title = `${post.title} | SHARVIX Studio Blog`;
         document.querySelector('meta[name="description"]')?.setAttribute('content', post.metaDescription || post.excerpt);
         if (post.keywords && post.keywords.length) {
             let kw = document.querySelector('meta[name="keywords"]');

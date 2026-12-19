@@ -5,7 +5,7 @@
     if (!form) return;
     const service = document.getElementById('enquiry-service');
     const requestedService = new URLSearchParams(window.location.search).get('service');
-    const preset = {"product-design":"Product & Dashboard Design","web-design-development":"Website Design & Development","mobile-app-design":"Mobile App Design","dashboard-design":"Product & Dashboard Design","design-strategy":"Other / Not sure yet","ui-ux":"UI/UX Design"};
+    const preset = {"product-design":"Product & Dashboard Design","web-design-development":"Website Design & Development","mobile-app-design":"Mobile App Design","dashboard-design":"Product & Dashboard Design","design-strategy":"Other / Not sure yet","ui-ux":"UI/UX Design","ui-ux-design":"UI/UX Design","blockchain-web3-design":"Blockchain & Cryptocurrency Website","graphic-design-branding":"Graphic Design & Branding","social-media-marketing":"Social Media Marketing"};
     if (service && !service.value && Object.prototype.hasOwnProperty.call(preset, requestedService)) service.value = preset[requestedService];
     const status = document.getElementById('enquiry-status');
     const button = document.getElementById('enquiry-submit');
