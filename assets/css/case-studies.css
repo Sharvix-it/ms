@@ -1,0 +1,51 @@
+/* Original case-study layout for Mangat Singh's existing personal portfolio. */
+.case-page .case-main{background:#fff;min-width:0}
+.case-project-hero .service-hero-inner{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);padding:clamp(36px,5vw,74px) 0;align-items:center}
+.case-project-hero .service-crumb,.case-list-hero .service-crumb{flex-wrap:wrap}
+.case-hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.case-hero-tags span{border:1px solid #ffffff40;border-radius:30px;padding:5px 12px;font-size:12px;color:#f0e7ff;font-weight:500}
+.case-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+.case-hero-actions .btn,.case-info-cta{white-space:normal;line-height:1.4;text-align:center}
+.case-source-btn{display:inline-flex;align-items:center;gap:10px;color:#fff;border:1px solid #ffffff50;border-radius:30px;padding:12px 18px;font-size:13px;font-weight:600;line-height:1.4}
+.case-source-btn:hover{background:#ffffff18;color:#fff}
+.case-source-btn svg,.case-text-link svg,.case-info-cta svg,.case-resources svg{width:16px;height:16px;flex:none}
+.case-art{margin:0;background:#fff;border-radius:20px;padding:10px;overflow:hidden;box-shadow:0 22px 50px #10072860}
+.case-art img{display:block;width:100%;height:auto;aspect-ratio:808/632;object-fit:contain;border-radius:12px;background:#f0e9fa}
+.case-art figcaption{color:#665c75;font-size:12px;text-align:center;padding:8px 3px 2px;line-height:1.5}
+.case-detail-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;padding-top:clamp(34px,5vw,66px);padding-bottom:clamp(38px,5vw,68px)}
+.case-story,.case-sidebar{min-width:0}
+.case-story section+section{margin-top:34px}
+.case-story h2,.case-section-head h2{font-size:clamp(22px,2.25vw,32px);font-weight:700;line-height:1.3;letter-spacing:-.55px;color:var(--dark);margin:0 0 14px}
+.case-story p{font-size:15px;line-height:1.85;color:var(--muted);margin:0;max-width:80ch}
+.case-decisions{display:grid;gap:12px}
+.case-decision{padding:18px 20px;border:1px solid #e9e1f4;border-left:3px solid #8a4de0;border-radius:12px;background:#fdfbff}
+.case-decision h3{font-size:16px;color:var(--dark);font-weight:650;line-height:1.5;margin:0 0 6px}
+.case-decision p{font-size:14px;line-height:1.75}
+.case-sidebar{display:grid;gap:18px}
+.case-info{border:1px solid #e8e0f2;border-radius:18px;padding:22px;background:#fff;box-shadow:0 5px 24px #31195e0d}
+.case-info h2{color:var(--dark);font-size:19px;line-height:1.4;font-weight:700;margin-bottom:14px}
+.case-info dl{margin:0}
+.case-info dt{font-size:12px;color:#766981;line-height:1.5;margin:0 0 3px}
+.case-info dd{color:var(--dark);font-size:14px;font-weight:550;margin:0 0 12px;padding:0 0 12px;border-bottom:1px solid #eee8f3;overflow-wrap:anywhere}
+.case-info dd a,.case-text-link{color:#7029d4;font-weight:600}
+.case-note{padding:12px 14px;border-radius:10px;background:#f6f0ff;color:#66567b;font-size:12px;line-height:1.65;margin:0 0 16px}
+.case-info-cta{display:flex;width:100%;justify-content:center;gap:8px;padding-left:10px;padding-right:10px}
+.case-resources>a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;color:#6531b4;font-size:13px;font-weight:550;line-height:1.55;border-bottom:1px solid #eee8f3}
+.case-resources>a:last-child{border-bottom:0;padding-bottom:0}
+.case-resources>a:hover,.case-text-link:hover{text-decoration:underline}
+.case-text-link{display:inline-flex;align-items:center;gap:6px;font-size:13px;line-height:1.5}
+.case-story .case-text-link{margin-top:14px}
+.case-related{padding:42px 0 54px;background:#faf7ff;border-top:1px solid #eee6f8}
+.case-section-head{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-bottom:24px}
+.case-section-head h2{margin:0}
+.case-related-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:100%}
+.case-card-read{font-size:12px;font-weight:650;color:#7029d4;margin-top:auto}
+.case-list-hero .case-list-inner{padding:clamp(38px,5.5vw,78px) 0}
+.case-list-inner h1{max-width:850px;margin-bottom:14px}
+.case-list-inner p{max-width:680px;margin:0}
+.case-list-section{padding-top:46px;padding-bottom:58px}
+.case-list .portfolio-name h3,.case-related .portfolio-name h3{font-size:18px;line-height:1.45}
+.case-page a:focus-visible{outline:3px solid #a578f4;outline-offset:3px}
+@media(max-width:900px){.case-detail-layout{grid-template-columns:minmax(0,1fr);gap:28px}.case-sidebar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.case-project-hero .service-hero-inner{grid-template-columns:1fr;padding:30px 0;gap:24px}.case-art{max-width:620px;width:100%}.case-story p{font-size:14px}.case-decision{padding:15px 17px}.case-story section+section{margin-top:28px}.case-hero-actions{margin-top:18px}.case-sidebar{grid-template-columns:1fr}.case-related{padding:32px 0 40px}}
+@media(max-width:540px){.case-related-grid{grid-template-columns:1fr}.case-hero-actions{align-items:stretch;flex-direction:column}.case-hero-actions .btn,.case-source-btn{justify-content:center}.case-info{padding:18px}.case-list-section{padding:32px 0 40px}}
