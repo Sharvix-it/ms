@@ -4,9 +4,9 @@
     const form = document.querySelector('.project-enquiry-form');
     if (!form) return;
     const service = document.getElementById('enquiry-service');
-    if (new URLSearchParams(window.location.search).get('service') === 'ui-ux' && service && !service.value) {
-        service.value = 'UI/UX Design';
-    }
+    const requestedService = new URLSearchParams(window.location.search).get('service');
+    const preset = {"product-design":"Product & Dashboard Design","web-design-development":"Website Design & Development","mobile-app-design":"Mobile App Design","dashboard-design":"Product & Dashboard Design","design-strategy":"Other / Not sure yet","ui-ux":"UI/UX Design"};
+    if (service && !service.value && Object.prototype.hasOwnProperty.call(preset, requestedService)) service.value = preset[requestedService];
     const status = document.getElementById('enquiry-status');
     const button = document.getElementById('enquiry-submit');
     const nativeButton = document.getElementById('enquiry-native');
