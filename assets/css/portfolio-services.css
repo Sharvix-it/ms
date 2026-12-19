@@ -58,3 +58,15 @@
 /* Final spacing refinement after live visual QA. */
 .portfolio-section{scroll-margin-top:88px}.portfolio-section .link-more{white-space:nowrap;display:inline-flex;align-items:center;gap:7px}.portfolio-section .link-more svg{width:15px;height:15px;flex:0 0 15px}.portfolio-footer .btn svg{width:17px;height:17px;flex:0 0 17px}
 @media(max-width:540px){.portfolio-section{scroll-margin-top:70px}.portfolio-section .link-more{white-space:normal}}
+
+/* Refined paired actions — equal height and icon alignment. */
+.portfolio-footer{gap:14px;margin-top:34px;align-items:center;justify-content:center}
+.portfolio-action{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;min-width:240px;padding:12px 24px;border-radius:50px;font-size:14px;font-weight:600;line-height:1.45;white-space:nowrap;transition:background .25s,color .25s,box-shadow .25s,transform .25s;border:1px solid transparent}
+.portfolio-action svg{width:18px;height:18px;flex:0 0 18px;stroke-width:1.8}
+.portfolio-action-primary{background:var(--grad);color:#fff;box-shadow:0 6px 16px #772ad92b}
+.portfolio-action-primary:hover{color:#fff;box-shadow:0 10px 24px #772ad942;transform:translateY(-2px)}
+.portfolio-action-secondary{background:#fff;border-color:#d8c5f4;color:#5a25aa}
+.portfolio-action-secondary:hover{background:#f1e8ff;border-color:#b897ed;transform:translateY(-2px)}
+.portfolio-action:focus-visible{outline:3px solid #b18cfb;outline-offset:3px}
+@media(max-width:540px){.portfolio-footer{flex-direction:column;align-items:stretch;gap:10px;margin-top:26px}.portfolio-action{width:100%;min-width:0;white-space:normal;text-align:center}}
+@media(prefers-reduced-motion:reduce){.portfolio-action{transition:none}.portfolio-action:hover{transform:none}}
