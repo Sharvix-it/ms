@@ -3,3 +3,8 @@
 .dropdown{min-width:260px;max-height:min(70vh,550px);overflow-y:auto}
 .studio-process{margin:1rem 0;padding-left:1.4rem;display:grid;gap:.8rem}
 @media(max-width:960px){.dropdown{min-width:0;max-height:none;overflow:visible}}
+
+/* Keep the additional marketing service accessible without changing the existing grid. */
+.sv-card .seo-service-link{margin-top:8px;padding-top:9px;font-size:13px;color:var(--primary);border-top:1px solid #f0ebfb}
+.service-hero-visual{margin:0}
+@media(max-width:960px){.nav{overflow-y:auto;overscroll-behavior:contain}.nav .dropdown{max-height:none;overflow:visible}}
