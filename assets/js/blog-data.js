@@ -29,6 +29,61 @@
 
 window.BLOG_POSTS = [
     {
+        slug: "website-traffic-but-no-enquiries",
+        title: "Website Traffic but No Enquiries? A Mobile Checklist",
+        excerpt: "Trace a customer’s journey from a social post to your inbox. Test calls, WhatsApp and forms before spending money on a redesign.",
+        metaDescription: "Getting website traffic but no enquiries? Test WhatsApp, calls and forms with a mobile checklist for businesses in Chandigarh, Mohali, Panchkula and Kharar.",
+        keywords: ["website traffic but no enquiries", "website redesign Chandigarh", "mobile website UX", "WhatsApp enquiries"],
+        category: "UI/UX Design",
+        tags: ["Website Redesign", "Local Business", "Mobile UX"],
+        date: "2026-12-20",
+        cover: "assets/images/blog/website-traffic-but-no-enquiries.webp",
+        coverWidth: 1599, coverHeight: 900,
+        coverAlt: "Website visits but no enquiries? A finger reaches for a dental clinic’s Book a visit button on a phone.",
+        url: "website-traffic-but-no-enquiries.html",
+        author: "Mangat Singh",
+        content: `<p>Imagine a patient in Mohali who finds your dental clinic on Instagram during a lunch break. The post says Saturday appointments are available. Your website opens with a photograph of the clinic and a button that says “Learn more”. She taps it, reads about the team and still has no idea how to ask for a Saturday slot.</p>
+<p>That visit might appear in your traffic report. The receptionist will never know it happened.</p>
+<p><strong>If your website gets visitors but no enquiries, start by sending yourself one enquiry from your phone.</strong> Follow the same link a customer would use. Stay with it until the right person receives the message and can reply. Where you get stuck tells you what to fix first.</p>
+<h2>Can a customer actually reach you?</h2>
+<p>Run this check on your own site using mobile data, with your admin account signed out. Tell the person handling enquiries to expect a test. Use your own details and include a recognisable phrase such as “Website test, Sunday evening”.</p>
+<ul>
+<li><strong>Call.</strong> Tap the number in the header and again in the footer. Check the digits on the dialler. If you have two branches, confirm which reception desk picks up.</li>
+<li><strong>WhatsApp.</strong> Open the chat and check the business name. Send the test message. Can someone on duty see it and reply from that account?</li>
+<li><strong>Contact form.</strong> Submit the form once. Note the time, then check the inbox or lead dashboard. Reply to the notification and confirm that the reply reaches the address you entered.</li>
+</ul>
+<p>A success message on the website only tells you what the visitor saw. If the form entry appears in your dashboard but the email is missing, check the notification address, filters and delivery settings. If the record is missing too, give your developer the page URL, time and steps to reproduce the issue. That evidence is much more useful than “the form sometimes breaks”.</p>
+<h2>Which page brings people in?</h2>
+<p>Open the link in your most recent social post or business profile. You may spend hours polishing the homepage while potential customers land on an old campaign page with a different phone number.</p>
+<p>For a business serving Chandigarh and the surrounding towns, the question might be as simple as “Will you come to my address?” A homeowner in Kharar looking for a kitchen estimate needs to know whether a site visit is available there. Put that answer beside the estimate button if you serve the area. If visits carry a fee, explain it before asking for an address.</p>
+<p>Compare the promise in the post with the first screen of the page. When a post offers a specific service, link directly to that service. Make this check part of your <a href="professional-social-media-management-for-businesses.html">social media publishing routine</a> whenever an offer changes.</p>
+<h2>What would you change on the first screen?</h2>
+<p>Here is how I would rewrite the clinic example. The wording assumes the clinic actually takes Saturday requests and confirms them by phone.</p>
+<blockquote><p><strong>Before</strong><br>Welcome to our centre of excellence.<br>Learn more</p></blockquote>
+<blockquote><p><strong>After</strong><br>Looking for a Saturday dental appointment in Mohali?<br>Choose a preferred time. Reception will call to confirm availability.<br><strong>Request a Saturday slot</strong></p></blockquote>
+<p>The word “request” matters. A patient who sees “Booking confirmed” may travel to the clinic expecting a reserved appointment. If staff still need to check the calendar, the confirmation screen should say that the request was received and explain what happens next.</p>
+<p>For a visual example of how I organise services and appointment options, see my <a href="healthcare-landing-page-design-case-study.html">medical landing page design case study</a>. The Saturday example here is illustrative.</p>
+<h2>Can someone finish the form with one hand?</h2>
+<p>Hold the phone as you normally would. Open the keyboard, type a number, make a mistake and try to correct it. Watch whether the floating chat icon covers the error, whether the page jumps and whether the form keeps the information you already entered.</p>
+<p>Then look at each required field. What decision does the answer help your team make before the first conversation?</p>
+<p>For example, a Panchkula interiors studio might need a project type, locality and callback number to route a request. Asking for a floor plan, full address and exact budget at this stage could leave someone stuck on a phone without the documents. Let them share those details when the designer calls.</p>
+<p>If your team spends hours returning unsuitable calls, keep one useful qualifying question. A choice between “Full kitchen renovation” and “Repair an existing cabinet” can save both sides a conversation when you only provide one of those services.</p>
+<h2>Are you counting clicks or conversations?</h2>
+<p>For one week, keep a simple tally by page. Record visits, contact attempts, genuine new conversations and suitable enquiries. Exclude tests, spam and repeated messages from the same person. A tap on WhatsApp can open a chat that the visitor closes without sending anything.</p>
+<p>Suppose a service page receives 200 visits, 12 WhatsApp taps and four new conversations. Two people are looking for work you offer in your service area. In this example, the tap rate is 6%, the conversation rate is 2% and the qualified enquiry rate is 1%. Each figure answers a different question. These are sample numbers, not industry benchmarks.</p>
+<ul>
+<li><strong>Few relevant visits?</strong> Review where visitors come from and which page they reach. A popular careers page can make the site look busy without bringing buyers.</li>
+<li><strong>Visits but few attempts?</strong> Show the offer, service area and next step to someone unfamiliar with the business. Ask them to find the price or request an estimate without coaching.</li>
+<li><strong>Attempts but no messages?</strong> Repeat the delivery test and inspect the form on the device customers use.</li>
+<li><strong>Messages but no bookings?</strong> Review the last few replies. Did someone answer the customer’s question and offer a specific next step?</li>
+</ul>
+<h2>Do you need a complete website redesign?</h2>
+<p>If the only fault is a form sending to an old mailbox, fix that today and repeat the test. If customers struggle to find services, prices and contact options across several pages, a wider <a href="web-design-development.html">website redesign</a> may be worth pricing.</p>
+<p>Start with one high-intent page. Save a screenshot, write down the change and compare similar periods with a similar mix of visitors. A handful of visits will tell you very little about a new design. You can still verify immediately that the phone rings and the form delivers.</p>
+<h2>Want a second pair of eyes on your website?</h2>
+<p>I’m Mangat Singh, a UI/UX designer and developer based in Chandigarh. <a href="contact.html">Send me the page your customers land on</a>, the service you want to sell and whether you prefer calls, WhatsApp messages or bookings. That gives us a specific starting point for deciding what to fix and what can stay.</p>`
+    },
+    {
         slug: "professional-social-media-management-for-businesses",
         title: "Professional Social Media Management Services for Businesses",
         excerpt: "We manage company social media pages, create branded content and plan consistent posts so businesses can focus on their customers.",
