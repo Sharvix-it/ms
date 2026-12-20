@@ -29,6 +29,104 @@
 
 window.BLOG_POSTS = [
     {
+        slug: "real-estate-website-design-chandigarh-mohali",
+        title: "Real Estate Website Design in Chandigarh & Mohali: From Clicks to Site Visits",
+        excerpt: "Try a property enquiry demo, check ten common listing mistakes and estimate the cost of a dealer website, builder site or property portal.",
+        metaDescription: "Planning a real estate website in Chandigarh, Mohali or Panchkula? Try a site visit demo and estimate design costs for property dealers and builders.",
+        keywords: ["real estate website design Chandigarh", "property dealer website Mohali", "real estate website development cost India", "property listing portal", "site visit booking"],
+        category: "Web Development",
+        tags: ["Real Estate", "Web Design", "Chandigarh", "Mohali"],
+        date: "2026-12-21",
+        cover: "assets/images/blog/real-estate-website-design-chandigarh-mohali.webp",
+        coverWidth: 1600, coverHeight: 900,
+        coverAlt: "Real estate website design for Chandigarh, Mohali and Panchkula with property listings on a laptop and phone at dusk",
+        url: "real-estate-website-design-chandigarh-mohali.html",
+        author: "Mangat Singh",
+        content: `<p>A buyer sends a screenshot of a flat to a property dealer at 9 pm. “Is this one still available? Can we see it on Sunday?” The screenshot shows a balcony, a logo and half a phone number. By morning, the dealer is trying to work out which of six similar flats the family meant.</p>
+<p>That’s the first problem I’d solve in a real estate website redesign. Give every property a shareable page, a short reference and a way to request a visit that carries the reference into the conversation. The agent can then answer the buyer’s question in the first reply.</p>
+<p>If you’re a property dealer, builder or sales manager in Chandigarh, Mohali or Panchkula, try the sample listing below. Then use the <a href="#property-budget">website cost calculator</a> to compare a single project page with a searchable portal.</p>
+<h2>What should a property website do first?</h2>
+<p>Look at the last ten enquiries your office handled. Write down what buyers asked before agreeing to a visit. If six people asked about parking, give parking a visible line next to the floor and lift details. If most callers wanted to know whether the advertised price included a particular charge, put the answer beside the price.</p>
+<p>A dealer handling resale homes needs a fast way to change a listing from available to under offer. A builder selling one development might need a better comparison between two floor plans. An agency sending paid traffic to a single project might only need a focused landing page. Before choosing a design, ask who in your office will keep the information current and how they’ll do it from a phone.</p>
+<h2>Before and after a mobile listing redesign</h2>
+<p>Here are two ways of presenting the same home. The property, image, dimensions and asking price are illustrative. This is a website design demo.</p>
+<blockquote><p><strong>Before</strong><br>Premium homes in a prime location. Luxury living with modern amenities. Contact us for details.</p></blockquote>
+<p>What can a family decide from that description? They can’t tell whether the home has enough bedrooms or whether someone who finds stairs difficult could visit. Even a buyer who likes the photograph has to call for the basics.</p>
+<p><strong>After</strong> — choose a visit time or ask for a floor plan below. Preview the message to see exactly what the agent would receive.</p>
+<div class="ms-property" id="property-demo">
+<img src="assets/images/blog/mohali-floor-demo.webp" width="960" height="540" loading="lazy" alt="Illustration of a modern builder floor with leafy balconies and a sandstone facade">
+<small>DESIGN DEMO · SAMPLE LISTING M-03</small>
+<b>3 BHK builder floor · Mohali</b>
+<div>₹95 lakh asking price · 1,250 sq ft carpet area</div>
+<div>First floor · Lift · 1 covered parking space</div>
+<label>What would you like to do?<select id="ms-action"><option>Request a site visit</option><option>Ask for a floor plan</option><option>Check availability</option></select></label>
+<label id="ms-slot-label">Preferred time<select id="ms-slot"><option>Saturday morning</option><option>Saturday afternoon</option><option>Sunday morning</option></select></label>
+<label>Your question (optional)<input id="ms-note" maxlength="160" autocomplete="off" placeholder="Is visitor parking available?"></label>
+<button type="button" id="ms-preview">Preview enquiry</button>
+<output id="ms-message" aria-live="polite"></output>
+<div>Demo only. No message is sent and no visit is booked.</div>
+</div>
+<p>Notice that the buyer never had to type the address. In a working property portal, the listing reference would travel with the message. The sales team would check availability and confirm a time before anyone set off.</p>
+<p><a href="contact.html">Ask me to design a listing for your inventory</a>. Send one public property link and the two questions your agents answer most often.</p>
+<h2>Ten checks before you pay for more property leads</h2>
+<ol>
+<li><strong>Open the actual campaign link.</strong> A post about a three-bedroom flat should open that flat. A generic homepage makes buyers repeat a search they have already done.</li>
+<li><strong>Share the page with another phone.</strong> Check that the preview shows the right property and that the link works without signing in.</li>
+<li><strong>Read the area label.</strong> A bare number in square feet makes comparisons difficult. State which measurement it represents and use the same basis across results.</li>
+<li><strong>Check the price breakdown.</strong> Distinguish an asking price from a starting price. If parking or maintenance is separate, explain that beside the figure.</li>
+<li><strong>Find the last availability update.</strong> Give one person responsibility for refreshing it. Keep sold pages useful by pointing to genuinely comparable alternatives.</li>
+<li><strong>Try the gallery on mobile data.</strong> Load a compact first image, then let buyers choose whether to open larger photos or video.</li>
+<li><strong>Check the map pin.</strong> A sales office and a construction site can be kilometres apart. Label both and confirm which one is the meeting point.</li>
+<li><strong>Return to search results.</strong> If a buyer has filtered for a lift and two bedrooms, the Back button should preserve those choices.</li>
+<li><strong>Send a test enquiry.</strong> Verify that the correct agent receives the property reference, question and reply details. Check the fallback when that agent is away.</li>
+<li><strong>Read the confirmation screen.</strong> Say whether the visitor has requested a slot or secured one. Include a way to change the arrangement.</li>
+</ol>
+<p>When a form appears to work but nobody receives a message, follow my <a href="website-traffic-but-no-enquiries.html">mobile enquiry checklist</a> before investing in another campaign.</p>
+<h2>How should buyers search Chandigarh and Mohali?</h2>
+<p>Start with the terms your customers use on calls. Someone asking for a floor in a particular Chandigarh sector may have little interest in a tower across town. A family comparing Kharar and Mohali may care more about covered parking and possession status than the exact locality. Let them select more than one area and show how many matching properties remain.</p>
+<p>On a phone, I’d give location, budget and bedroom count the first row of controls. Keep additional choices such as floor, lift and furnishing within a second panel. When there are no matches, offer a specific change such as removing the furnishing filter. Keep the original budget intact unless the buyer chooses to change it.</p>
+<p>For local search, build a neighbourhood page only when you can maintain useful local information. A Zirakpur page could show current inventory, the types of homes your team handles and how to arrange viewings there. A Panchkula page might organise homes by sector. Repeating one paragraph with a different place name gives a family little reason to stay.</p>
+<h2>Where maps, walkthroughs and floor plans earn their space</h2>
+<p>A family comparing two homes might want to know whether the third bedroom opens directly into the living room. A legible floor plan answers that in seconds. Show a thumbnail that expands without a registration form. Label the layout and unit type, especially when several configurations share the same bedroom count.</p>
+<p>A short walkthrough can explain how the rooms connect. Start at the entrance and move through the home in a continuous sequence. Label sample apartments and architectural renders clearly. If you already have a 360° tour, give it a separate launch button so a buyer checking the price on a slow connection can skip the download.</p>
+<p>Use a Google Maps link for directions once you have an appropriate location to share. If the home is occupied and the owner wants the address kept private, show the general area and arrange an exact meeting point privately.</p>
+<h2>What happens after a WhatsApp enquiry?</h2>
+<p>Imagine two people covering the same office. One answers calls while the other shows properties. A visitor requests a Sunday viewing during a site visit. If only the agent on the road sees the message, it might sit unanswered until evening.</p>
+<p>For a small team, a shared enquiry list with a named owner and next action may be enough. For a larger office, connect the website to your customer relationship management system (CRM). Carry over the listing ID, source page, preferred time and the contact method the buyer chose. Agree on who gets the enquiry when the assigned agent is unavailable.</p>
+<p>Track the difference between a WhatsApp tap, a received message, a confirmed appointment and an attended visit. For example, if 12 people ask about a home, six confirm a time and two attend, ask the other four what changed. They might have received directions to the office instead of the site. A clearer meeting point could be more useful than a new ad.</p>
+<h2>Real estate website development cost in India</h2>
+<p>Use these sample starting budgets to plan a conversation about scope. They’re illustrative estimates, not binding quotes or market averages. A developer needs to see your listings, content and existing tools before confirming a fee.</p>
+<ul>
+<li><strong>₹9,999 · Landing page.</strong> One project, a gallery, key facts, directions and an enquiry form.</li>
+<li><strong>₹24,999 · Dealer website.</strong> A business profile, selected homes, local coverage and individual enquiry links.</li>
+<li><strong>₹49,999 · Builder website.</strong> Multiple projects, floor plans, project galleries and site visit requests.</li>
+<li><strong>₹99,999 · Listing portal.</strong> Search, filters and a dashboard for managing inventory.</li>
+<li><strong>₹1,99,999 · Portal with CRM.</strong> Lead routing, agent access and a defined integration with your existing sales system.</li>
+</ul>
+<div class="ms-property" id="property-budget">
+<small>WEBSITE COST CALCULATOR · INR</small>
+<b>Plan your first year</b>
+<label>Website scope<select id="ms-package"><option value="9999">Property landing page</option><option value="24999" selected>Property dealer website</option><option value="49999">Builder website</option><option value="99999">Listing portal</option><option value="199999">Portal with CRM</option></select></label>
+<label>Maintenance at ₹4,999 per month<select id="ms-months"><option value="0">No maintenance</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></label>
+<output aria-live="polite" id="ms-total">Estimated total · ₹24,999</output>
+<div>Excludes taxes, hosting, domain, paid software, photography and advertising.</div>
+</div>
+<p>For example, a dealer website with six months of support adds ₹29,994 to the ₹24,999 build, bringing the estimate to ₹54,993. Before committing to maintenance, ask how many listing updates are included, who checks the forms and how quickly sold inventory can be removed.</p>
+<p><a href="contact.html">Request an itemised website quote</a> with your preferred scope, approximate number of active listings and the software your team already uses.</p>
+<h2>Questions property dealers ask before a redesign</h2>
+<h3>Do I need a portal for ten properties?</h3>
+<p>Start with a small collection of well-maintained pages if buyers can scan them easily. A portal becomes more useful when buyers need several filters or multiple people update inventory every day. Ask to see how long it takes to add a home and mark it sold.</p>
+<h3>Can I keep my existing domain and property links?</h3>
+<p>Usually, yes, if you control the domain and have access to the site. Save a list of the URLs used in ads, brochures and WhatsApp messages. Keep those addresses where practical and map changed pages to their closest replacements. Test the old links before restarting campaigns.</p>
+<h3>Can my social media posts link directly to a site visit?</h3>
+<p>Yes. Give every campaign a link that opens the relevant listing with the visit section in view. Include a short summary above the form so the buyer can check the property before selecting a time. Keep a link back to the full gallery for anyone who needs a second look. When the home sells, update the campaign destination and the page together.</p>
+<h3>What should I prepare for a first meeting?</h3>
+<p>Bring one typical listing, a floor plan you have permission to publish, and an example of a common buyer question with personal details removed. Show how your agents handle a new request today. That short demonstration helps identify which parts of the process are worth automating.</p>
+<h2>Planning a real estate website in Chandigarh or Mohali?</h2>
+<p>I’m Mangat Singh, a UI/UX designer and website developer based in Chandigarh. I work with businesses in Mohali, Panchkula, Kharar, Zirakpur and beyond. If your team is spending time matching screenshots to properties, let’s start with one listing and the reply your agent needs to send.</p>
+<p>Explore my <a href="web-design-development.html">website design and development services</a> or <strong><a href="contact.html">contact Mangat Singh for a real estate website quotation</a></strong>. Include your city and whether you need a landing page, a dealer website or a searchable portal.</p>`
+    },
+    {
         slug: "website-traffic-but-no-enquiries",
         title: "Website Traffic but No Enquiries? A Mobile Checklist",
         excerpt: "Trace a customer’s journey from a social post to your inbox. Test calls, WhatsApp and forms before spending money on a redesign.",
