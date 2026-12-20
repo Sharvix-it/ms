@@ -107,11 +107,11 @@ window.BLOG_POSTS = [
 <small>WEBSITE COST CALCULATOR · INR</small>
 <b>Plan your first year</b>
 <label>Website scope<select id="ms-package"><option value="9999">Property landing page</option><option value="24999" selected>Property dealer website</option><option value="49999">Builder website</option><option value="99999">Listing portal</option><option value="199999">Portal with CRM</option></select></label>
-<label>Maintenance at ₹4,999 per month<select id="ms-months"><option value="0">No maintenance</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></label>
+<label>Maintenance at ₹2,999 per month<select id="ms-months"><option value="0">No maintenance</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></label>
 <output aria-live="polite" id="ms-total">Estimated total · ₹24,999</output>
 <div>Excludes taxes, hosting, domain, paid software, photography and advertising.</div>
 </div>
-<p>For example, a dealer website with six months of support adds ₹29,994 to the ₹24,999 build, bringing the estimate to ₹54,993. Before committing to maintenance, ask how many listing updates are included, who checks the forms and how quickly sold inventory can be removed.</p>
+<p>For example, a dealer website with six months of support adds ₹17,994 to the ₹24,999 build, bringing the estimate to ₹42,993. Before committing to maintenance, ask how many listing updates are included, who checks the forms and how quickly sold inventory can be removed.</p>
 <p><a href="contact.html">Request an itemised website quote</a> with your preferred scope, approximate number of active listings and the software your team already uses.</p>
 <h2>Questions property dealers ask before a redesign</h2>
 <h3>Do I need a portal for ten properties?</h3>
