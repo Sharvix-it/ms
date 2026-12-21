@@ -19,6 +19,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | website-development-cost-india-2027.html | Website development cost in India | scope and budget comparisons, freelance vs agency, project quotations |
 | mobile-app-ui-ux-design-cost-india-2027.html | Mobile app UI/UX design cost in India | Figma deliverables, MVP budget, quote comparison |
 | professional-social-media-management-for-businesses.html | What social media management includes for businesses | brand consistency, publishing and page management |
+| how-to-get-your-first-sale-online.html | How to get your first sale online | first online customer, offer validation, small business marketing, sales funnel |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
