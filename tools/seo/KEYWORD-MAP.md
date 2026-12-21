@@ -20,6 +20,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | mobile-app-ui-ux-design-cost-india-2027.html | Mobile app UI/UX design cost in India | Figma deliverables, MVP budget, quote comparison |
 | professional-social-media-management-for-businesses.html | What social media management includes for businesses | brand consistency, publishing and page management |
 | how-to-get-your-first-sale-online.html | How to get your first sale online | first online customer, offer validation, small business marketing, sales funnel |
+| website-social-media-packages-chandigarh-mohali.html | Monthly website and social media packages in Chandigarh and Mohali | landing page, WhatsApp enquiries, Starter pricing and monthly service scope |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.

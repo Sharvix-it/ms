@@ -29,6 +29,169 @@
 
 window.BLOG_POSTS = [
     {
+        slug: "website-social-media-packages-chandigarh-mohali",
+        title: "Website & Social Media Management in Chandigarh and Mohali From ₹4,999/Month",
+        excerpt: "See how a local business can turn an Instagram post into a WhatsApp enquiry. Try six demos and compare three monthly plans.",
+        metaDescription: "Get a landing page, 8 social posts, 4 edits and 5 new listings from ₹4,999/month in Chandigarh and Mohali. Try six demos and ask Mangat Singh for a free consultation.",
+        keywords: ["website design Chandigarh","social media management Mohali","website and social media packages","small business landing page Chandigarh","monthly website subscription India"],
+        category: "Web Development",
+        tags: ["Small Business","Social Media","Chandigarh","Mohali"],
+        date: "2026-12-21",
+        cover: "assets/images/blog/website-social-media-packages-chandigarh-mohali.webp",
+        coverWidth: 1600,
+        coverHeight: 900,
+        coverAlt: "Website and social media packages from ₹4,999 a month in Chandigarh and Mohali, illustrated by a bakery website and matching social posts",
+        url: "website-social-media-packages-chandigarh-mohali.html",
+        author: "Mangat Singh",
+        content: `<p>It’s Thursday evening. Someone in Chandigarh saves a photo of your raspberry cake on Instagram. They need a one-kilo cake by Saturday at 5 pm. Can they still order? Where do they pick it up?</p>
+<p>If your bio links to a menu from last winter, they have to wait for a reply. A better link takes them straight to the cake they saw, with the sizes, current price, order deadline and a button to ask about Saturday. You open WhatsApp to a specific order request instead of another “Price?”</p>
+<p>I’m Mangat Singh, a UI/UX designer based in Mohali. My <strong>₹4,999/month Starter package</strong> pairs one landing page with social media management. I help you decide what to show in the post, what belongs on the page and what your customer should be able to ask in one tap.</p>
+<div class="lp-shortcuts"><a class="lp-action" href="#business-demos">Try a business demo ↓</a><a href="#compare-plans">Compare monthly plans</a></div>
+<p class="lp-note">Plans are paid monthly in advance. A 12-month minimum applies when there is no separate website build fee. <a href="subscription-payment-policy.html">View Terms &amp; Conditions</a></p>
+<h2 id="business-demos">From Instagram to a WhatsApp enquiry</h2>
+<p>Choose a business, read the sample caption and tap the green button on its landing page to preview the customer’s message. These are fictional examples. The preview sends nothing and makes no booking.</p>
+<fieldset class="lp-demo"><legend>Choose your business</legend>
+<div class="lp-choices">
+<input type="radio" id="demo-bakery" name="local-business" value="bakery" aria-controls="view-bakery" checked><label for="demo-bakery">Bakery</label>
+<input type="radio" id="demo-property" name="local-business" value="property" aria-controls="view-property"><label for="demo-property">Real estate</label>
+<input type="radio" id="demo-salon" name="local-business" value="salon" aria-controls="view-salon"><label for="demo-salon">Salon</label>
+<input type="radio" id="demo-ielts" name="local-business" value="ielts" aria-controls="view-ielts"><label for="demo-ielts">IELTS centre</label>
+<input type="radio" id="demo-clinic" name="local-business" value="clinic" aria-controls="view-clinic"><label for="demo-clinic">Dental clinic</label>
+<input type="radio" id="demo-cafe" name="local-business" value="cafe" aria-controls="view-cafe"><label for="demo-cafe">Café</label>
+<div class="lp-preview" id="view-bakery" role="group" aria-label="Bakery example">
+<div class="lp-post"><small>Instagram caption</small><p>Planning a Saturday birthday? See our raspberry cake sizes and pickup times.</p></div>
+<div class="lp-site">
+<div aria-hidden="true" class="lp-photo"></div>
+<div><small>Sector 35, Chandigarh</small><h3>Raspberry cream cake</h3><p>500 g or 1 kg · From ₹850. Order by Thursday evening for Saturday pickup between 4 and 7 pm.</p>
+<details><summary>Check Saturday pickup</summary>
+<div class="lp-message"><small>WhatsApp draft · Preview only</small><p>Hi, can I pick up a 1 kg raspberry cream cake in Sector 35 this Saturday at 5 pm? What would it cost?</p></div></details></div>
+</div>
+<a class="lp-demo-link" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20tried%20your%20bakery%20example.%20Can%20we%20discuss%20a%20similar%20landing%20page%20and%20social%20posts%20for%20my%20bakery%20in%20a%20free%20consultation%3F">Ask Mangat on WhatsApp about a page for my bakery <span aria-hidden="true">↗</span></a>
+</div>
+<div class="lp-preview" id="view-property" role="group" aria-label="Real estate example">
+<div class="lp-post"><small>Instagram caption</small><p>See the balcony view from this 3 BHK before you plan a visit.</p></div>
+<div class="lp-site">
+<div aria-hidden="true" class="lp-photo"></div>
+<div><small>Sector 82, Mohali</small><h3>3 BHK with a park view</h3><p>Home M82 · Second floor, lift and one covered parking space. Sunday viewings by appointment.</p>
+<details><summary>Request a site visit</summary>
+<div class="lp-message"><small>WhatsApp draft · Preview only</small><p>Hi, is home M82 in Sector 82 still available? Please share the asking price and a Sunday morning viewing slot.</p></div></details></div>
+</div>
+<a class="lp-demo-link" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20tried%20your%20real%20estate%20example.%20Can%20we%20discuss%20a%20similar%20landing%20page%20and%20social%20posts%20for%20my%20real%20estate%20business%20in%20a%20free%20consultation%3F">Ask Mangat on WhatsApp about a page for my real estate business <span aria-hidden="true">↗</span></a>
+</div>
+<div class="lp-preview" id="view-salon" role="group" aria-label="Salon example">
+<div class="lp-post"><small>Instagram caption</small><p>Getting ready for a wedding? See what our party makeup appointment includes.</p></div>
+<div class="lp-site">
+<div aria-hidden="true" class="lp-photo"></div>
+<div><small>Phase 7, Mohali</small><h3>Party makeup and hair</h3><p>A 90-minute appointment includes makeup and hairstyling. Bring your own accessories. Tell us when you need to leave.</p>
+<details><summary>Ask for a time slot</summary>
+<div class="lp-message"><small>WhatsApp draft · Preview only</small><p>Hi, I need party makeup and hair in Phase 7 on Saturday. Can I be ready by 4 pm? Please share the price.</p></div></details></div>
+</div>
+<a class="lp-demo-link" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20tried%20your%20salon%20example.%20Can%20we%20discuss%20a%20similar%20landing%20page%20and%20social%20posts%20for%20my%20salon%20in%20a%20free%20consultation%3F">Ask Mangat on WhatsApp about a page for my salon <span aria-hidden="true">↗</span></a>
+</div>
+<div class="lp-preview" id="view-ielts" role="group" aria-label="IELTS centre example">
+<div class="lp-post"><small>Instagram caption</small><p>Working during the day? Try an evening IELTS speaking class in Kharar.</p></div>
+<div class="lp-site">
+<div aria-hidden="true" class="lp-photo"></div>
+<div><small>Kharar, Punjab</small><h3>Evening speaking practice</h3><p>Tuesday and Thursday, 6 to 7 pm. Practise a cue card with a partner and get feedback from the trainer.</p>
+<details><summary>Ask about a trial class</summary>
+<div class="lp-message"><small>WhatsApp draft · Preview only</small><p>Hi, is there a seat in the Thursday 6 pm speaking class in Kharar? What is the trial fee?</p></div></details></div>
+</div>
+<a class="lp-demo-link" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20tried%20your%20ielts%20centre%20example.%20Can%20we%20discuss%20a%20similar%20landing%20page%20and%20social%20posts%20for%20my%20IELTS%20centre%20in%20a%20free%20consultation%3F">Ask Mangat on WhatsApp about a page for my IELTS centre <span aria-hidden="true">↗</span></a>
+</div>
+<div class="lp-preview" id="view-clinic" role="group" aria-label="Dental clinic example">
+<div class="lp-post"><small>Instagram caption</small><p>Need an appointment after work? See our evening reception hours and directions.</p></div>
+<div class="lp-site">
+<div aria-hidden="true" class="lp-photo"></div>
+<div><small>Sector 20, Panchkula</small><h3>Evening dental appointments</h3><p>Reception is open until 7 pm on weekdays. Request a slot and wait for the team to confirm before travelling.</p>
+<details><summary>Request an appointment</summary>
+<div class="lp-message"><small>WhatsApp draft · Preview only</small><p>Hello, is an appointment available after 6 pm on Friday at the Sector 20 clinic? Please confirm the time and consultation fee.</p></div></details></div>
+</div>
+<a class="lp-demo-link" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20tried%20your%20dental%20clinic%20example.%20Can%20we%20discuss%20a%20similar%20landing%20page%20and%20social%20posts%20for%20my%20dental%20clinic%20in%20a%20free%20consultation%3F">Ask Mangat on WhatsApp about a page for my dental clinic <span aria-hidden="true">↗</span></a>
+</div>
+<div class="lp-preview" id="view-cafe" role="group" aria-label="Café example">
+<div class="lp-post"><small>Instagram caption</small><p>Lunch for two? See the wood-fired pizza menu and our weekend table timings.</p></div>
+<div class="lp-site">
+<div aria-hidden="true" class="lp-photo"></div>
+<div><small>Sector 8, Chandigarh</small><h3>Weekend pizza lunch</h3><p>Choose a pizza and two coolers from the lunch menu between noon and 3 pm. Tell us your party size and arrival time.</p>
+<details><summary>Check table availability</summary>
+<div class="lp-message"><small>WhatsApp draft · Preview only</small><p>Hi, do you have a table for two this Sunday at 1 pm in Sector 8? Is the pizza lunch menu available?</p></div></details></div>
+</div>
+<a class="lp-demo-link" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20tried%20your%20caf%C3%A9%20example.%20Can%20we%20discuss%20a%20similar%20landing%20page%20and%20social%20posts%20for%20my%20caf%C3%A9%20in%20a%20free%20consultation%3F">Ask Mangat on WhatsApp about a page for my café <span aria-hidden="true">↗</span></a>
+</div>
+</div></fieldset>
+<p>Try the same test with your latest post. Hand your phone to someone who has never visited your business. Ask them to find the price, the location and the next available date. Wherever they stop to ask you a question, you have found something worth adding to the page.</p>
+<p>For a property business, the most useful detail might be a listing reference. A dealer who receives “Can we see M82?” can check the right flat without asking for a screenshot. My <a href="real-estate-website-design-chandigarh-mohali.html">real estate website guide</a> shows how to carry that reference through to a site visit.</p>
+<h2 id="starter-month">What ₹4,999 buys in a month</h2>
+<p>Let’s plan a month for that Sector 35 bakery. The owner wants more advance orders for celebration cakes. We agree on one destination for the Instagram bio and story links. The owner sends authorised photos, confirms prices and flags sold-out dates. I use those details to keep the page and posts consistent.</p>
+<h3>Eight social posts with a purpose</h3>
+<ol>
+<li><strong>Week one.</strong> Show the signature cake whole in one post. In the next, show a slice beside a plate so a buyer can judge the portion.</li>
+<li><strong>Week two.</strong> Compare the two sizes with their prices. Follow up with a short guide to ordering an inscription.</li>
+<li><strong>Week three.</strong> Show the bakery entrance so first-time visitors recognise it. Then share a pickup checklist with the latest collection time.</li>
+<li><strong>Week four.</strong> Announce a new flavour and link to its listing. Use the eighth post to share the next weekend’s order deadline.</li>
+</ol>
+<h3>Four edits and five new listings</h3>
+<p>For this bakery, one listing could be a new cake with a photo, size and price on the existing page. Five new flavours would use the five listings. Four separate edits might change the pickup window, update a price, mark a date as full and replace the main photo. I’ll confirm how we count your requests in the written quote.</p>
+<p>Once Saturday fills up, the page should say so and offer the next pickup date. That small change matters to a family deciding whether to drive from Mohali to Chandigarh. It also saves the baker from answering the same question all evening.</p>
+<div class="lp-invite">
+<small>Free website consultation</small>
+<h3>What do customers keep asking you?</h3>
+<p>Send me your Instagram profile and the question you answer most often. We can use that question to plan the first screen of your landing page.</p>
+<a class="lp-action" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20am%20interested%20in%20the%20%E2%82%B94%2C999%2Fmonth%20Starter%20package.%20Could%20we%20discuss%20my%20landing%20page%20and%208%20social%20posts%20in%20a%20free%20consultation%3F">Discuss Starter on WhatsApp ↗</a>
+</div>
+<h2 id="compare-plans">Which monthly package fits your business?</h2>
+<p>Start with the number of services that need their own page. Then count how many new items and changes you made last month. All three packages include <strong>hosting, maintenance, technical support and social media management</strong>. Posts, edits and new listings below are monthly allowances. Your written quote confirms the scope before you pay.</p>
+<div class="lp-plans"><div class="lp-plan">
+<h3>Starter</h3><div class="lp-rate">₹4,999<span> / month</span></div>
+<p>One offer, event or campaign</p>
+<dl>
+<div><dt>Website</dt><dd>1 landing page</dd></div>
+<div><dt>Social posts</dt><dd>8</dd></div>
+<div><dt>Website edits</dt><dd>4</dd></div>
+<div><dt>New listings</dt><dd>5</dd></div>
+</dl>
+<p>WhatsApp and enquiry form</p>
+<a class="lp-action" href="contact.html?service=web-design-development&amp;plan=starter#project-form">Enquire about Starter</a>
+</div>
+<div class="lp-plan">
+<h3>Professional</h3><div class="lp-rate">₹9,999<span> / month</span></div>
+<p>Several services or locations</p>
+<dl>
+<div><dt>Website</dt><dd>Up to 5 pages</dd></div>
+<div><dt>Social posts</dt><dd>16</dd></div>
+<div><dt>Website edits</dt><dd>10</dd></div>
+<div><dt>New listings</dt><dd>12</dd></div>
+</dl>
+<p>WhatsApp, form and monthly report</p>
+<a class="lp-action" href="contact.html?service=web-design-development&amp;plan=professional#project-form">Enquire about Professional</a>
+</div>
+<div class="lp-plan">
+<h3>Enterprise</h3><div class="lp-rate">₹14,999<span> / month</span></div>
+<p>Frequent listings and campaigns</p>
+<dl>
+<div><dt>Website</dt><dd>Up to 10 pages</dd></div>
+<div><dt>Social posts</dt><dd>30</dd></div>
+<div><dt>Website edits</dt><dd>Unlimited</dd></div>
+<div><dt>New listings</dt><dd>25</dd></div>
+</dl>
+<p>WhatsApp, form, reporting and priority support</p>
+<a class="lp-action" href="contact.html?service=web-design-development&amp;plan=enterprise#project-form">Enquire about Enterprise</a>
+</div></div>
+<p class="lp-note">Payment is monthly in advance. A 12-month minimum applies if the website has no separate build fee. Prices exclude applicable taxes and approved extras. <a href="subscription-payment-policy.html">Read the Subscription &amp; Payment Policy</a></p>
+<p><strong>One campaign?</strong> A Kharar IELTS centre promoting a single evening batch could start with Starter. If it needs separate pages for speaking classes, writing feedback and mock tests, Professional gives each post a more useful destination.</p>
+<p><strong>Changing inventory?</strong> A Mohali property dealer adding 18 listings each month would exceed Professional’s 12. Enterprise allows 25. Its unlimited edits cover changes within the agreed website scope. A new booking system, property portal or CRM integration needs its own estimate.</p>
+<h2 id="payment">Monthly subscription or one-time build?</h2>
+<p>If someone on your team already creates posts and updates product details, ask me for a <a href="web-design-development.html">one-time website quote</a>. The optional ₹2,999/month maintenance service is available only after a one-time build. There is no separate maintenance charge on any of these three subscriptions.</p>
+<p>Before you subscribe, we’ll agree on the social accounts, post formats, approvals and handover arrangements. Domain registration, ad spend and paid tools are separate unless your quote includes them. Cancellation requires 30 days’ written notice, and any agreed minimum term still applies.</p>
+<h2 id="measure">How to tell if the page is working</h2>
+<p>Keep a simple weekly count of enquiries, qualified requests and confirmed orders. For the bakery, “How much?” is an enquiry. “Can I collect a 1 kg cake on Saturday at 5?” is a qualified request. Only count an order when the bakery and buyer have confirmed it.</p>
+<p>If people open the page but rarely message you, <a href="website-traffic-but-no-enquiries.html">check the mobile enquiry path</a>. If several people ask about Saturday after you sell out, move availability above the button. If people ask for quotes but don’t confirm, look at the price, pickup options and response time before adding more posts. No package guarantees a particular number of leads or sales.</p>
+<h2 id="consultation">Plan your first page with me</h2>
+<p>Tell me what you sell, which area you serve and the one action you want a customer to take. A salon in Phase 7 might want appointment requests. A café in Sector 8 might want table enquiries for its quieter lunch hours. I’ll help you decide whether one page is enough and what the first eight posts should cover.</p>
+<div class="lp-shortcuts"><a class="lp-action" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20read%20your%20website%20and%20social%20media%20package%20guide.%20Could%20we%20arrange%20a%20free%20consultation%3F%20I%20would%20like%20to%20discuss%20my%20business%20and%20the%20right%20plan.">Get a free consultation on WhatsApp ↗</a><a href="contact.html?service=web-design-development#project-form">Use the enquiry form</a></div>
+<p class="lp-note">You can review the message before sending it. An enquiry does not start a subscription.</p>`
+    },
+    {
         slug: "how-to-get-your-first-sale-online",
         title: "How to Get Your First Sale Online: A Zero-to-One Marketing Plan",
         excerpt: "Start with one customer, one clear offer and one reliable buying path. Follow a seven-day action plan to test demand before increasing your marketing budget.",
