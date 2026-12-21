@@ -193,117 +193,137 @@ window.BLOG_POSTS = [
     },
     {
         slug: "how-to-get-your-first-sale-online",
-        title: "How to Get Your First Sale Online: A Zero-to-One Marketing Plan",
-        excerpt: "Start with one customer, one clear offer and one reliable buying path. Follow a seven-day action plan to test demand before increasing your marketing budget.",
-        metaDescription: "Learn how to get your first sale online with a practical seven-day plan for customer research, offer design, social media, landing pages and follow-up.",
-        keywords: ["how to get your first sale online","first online sale","how to get first customer","small business marketing strategy","customer acquisition for startups","social media marketing for small businesses"],
+        title: "How to Get Your First Sale Online With Instagram and WhatsApp",
+        excerpt: "Turn “Price?” into a clear quote. Write a post and a WhatsApp reply for your business, then try a seven-day plan to find your first paying customer.",
+        metaDescription: "Learn how to get your first sale online with a seven-day plan, a free Instagram caption and WhatsApp reply builder, and examples from Mohali and Chandigarh.",
+        keywords: ["how to get your first sale online", "how to get your first customer", "Instagram marketing for small businesses", "WhatsApp sales reply", "landing page design Mohali", "small business marketing Chandigarh"],
         category: "Social Media Marketing",
-        tags: ["First Customer","Small Business","Digital Marketing","Sales Strategy","Social Media"],
+        tags: ["First Sale", "Instagram", "WhatsApp", "Small Business", "Mohali"],
         date: "2026-12-21",
         cover: "assets/images/blog/how-to-get-your-first-sale-online.webp",
         coverWidth: 1600,
         coverHeight: 900,
-        coverAlt: "Illustrative small-business team reviewing a first online order on a laptop with a product preview on a phone",
+        coverAlt: "Two small business owners checking a candle gift box order on a laptop and phone",
         url: "how-to-get-your-first-sale-online.html",
         author: "Mangat Singh",
-        content: `<p>Your new website is live, your Instagram page looks professional and you have started sharing posts. But no one has bought anything yet. Before spending more on advertisements or changing the entire website, work backwards from one real purchase.</p>
-<p><strong>To get your first sale online, focus on one specific customer, one clear offer and one reliable way to buy or request a quote.</strong> Show the offer to people who have the problem it solves, answer their questions and learn what prevents them from making a decision.</p>
-<p>I am Mangat Singh, a UI/UX designer and web developer based in Mohali, near Chandigarh. This guide explains how a new product or service business can use website design, branding, social media content and customer conversations to move from zero to its first customer. The examples are illustrative, not reported client results.</p>
-<h2>What does going from zero to one actually mean?</h2>
-<p>Your first sale is a useful milestone because a person has decided to exchange money for something you offer. A follower, a website visit, a message and a paid order are different stages. Do not treat them as the same thing.</p>
-<p>For a physical product, the first sale might be a genuine order with payment confirmed. For a service business, it might be an accepted proposal and the agreed initial payment. For a subscription business, it might be an activated paid subscription. Choose the definition before starting your campaign.</p>
-<p>One transaction does not prove that a business can scale. It does give you a real conversation to learn from: what motivated the buyer, what information they needed and why they chose to proceed.</p>
-<h2>Step 1: Find a customer with an active problem</h2>
-<p>A new business rarely needs to reach everyone. Start by writing down a particular type of customer, the problem they are already trying to solve and the situation in which your offer becomes relevant.</p>
-<p>For example, imagine a small interiors studio in Mohali selling a kitchen-planning consultation. Rather than targeting everyone interested in beautiful interiors, it could focus on homeowners who have received possession of a flat and need to decide on storage, layout and budget before hiring an installer.</p>
-<p>Ask five to ten relevant people about their current process, if they are willing to talk. Ask what they have already tried, what is still difficult and what would make a purchase decision easier. Avoid leading questions like “Would you buy my amazing service?” Listen for specific words and practical constraints.</p>
-<p>Record common questions without collecting unnecessary personal details. If the problem is not urgent enough for customers to spend money on, changing the advertisement alone is unlikely to solve it.</p>
-<h2>Step 2: Create one clear offer people can understand</h2>
-<p>An offer connects a particular problem to a specific deliverable. Before writing a social caption, answer these questions:</p>
+        content: `<p>“Price?”</p>
+<p>You reply “₹699” and the conversation ends. Was the price too high? Maybe. But imagine the person on the other end. They need two gifts for a housewarming in Chandigarh on Saturday. They’re trying to find out whether you can have both wrapped and ready in Mohali by Friday evening.</p>
+<p>To get your first sale online, <strong>give the buyer enough information to make the next decision</strong>. Answer the price question, show what’s included and ask for the one detail you need to confirm the order.</p>
+<p>I’m <a href="about.html">Mangat Singh</a>, a UI/UX designer and web developer in Mohali. Here’s how I’d set up that first sale for a small business selling through Instagram and WhatsApp. The candle shop and prices in this guide are examples.</p>
+<div class="fs-links"><a class="fs-button" href="#section-6">Read the sample chat ↓</a><a href="#seven-day-plan">Go to the 7-day plan</a></div>
+
+<h2 id="section-1">What counts as your first sale?</h2>
+<p>A message tells you someone is interested. An order tells you they’ve chosen something. For this exercise, count a sale when the customer has agreed to the order and you’ve received the payment you agreed on. For a service, that might be a booking advance. For cash on delivery, count it when you collect the money.</p>
+<p>Separating these steps helps you spot what needs fixing. If you’re getting plenty of messages but nobody accepts a quote, your next experiment should start with your replies.</p>
+
+<h2 id="section-2">Pick one buyer and one occasion</h2>
+<p>Start with a situation you can picture. “People who like candles” gives you a large audience and very little to say. “Someone who needs a ready-to-give housewarming present by Friday” tells you what to photograph, which details matter and when to post.</p>
+<p>Ask someone who recently bought a similar gift what they checked before paying. If they mention the wrapping, show the closed box as well as the candle. If they were worried about time, put the pickup window next to the price.</p>
+
+<h2 id="section-3">Write an offer people can act on</h2>
+<p>A Mohali seller could post a short video of the box being packed and put this underneath it.</p>
+<blockquote>Housewarming this weekend? Pick up a lavender candle, gift box and handwritten card for ₹699 in Phase 7, Mohali. Order by Thursday for Friday pickup from 4 to 7 pm. Tap the WhatsApp link in our bio and tell us how many boxes you need.</blockquote>
+<p>A service business can use the same structure. An IELTS tutor in Kharar could offer one 30-minute speaking mock test with written feedback, state the fee and ask which evening suits the student.</p>
+
+<section id="offer-builder" class="fs-tool" aria-labelledby="offer-heading">
+<span class="fs-label">Free offer builder</span>
+<h3 id="offer-heading">Write your post and first reply</h3>
+<p>Choose an example and replace the details with your own. The drafts update on this page. Nothing is sent or published.</p>
+<div class="fs-editor" hidden>
+<fieldset class="fs-kind"><legend>What are you selling?</legend>
+<label><input type="radio" name="fs-kind" value="product" checked><span>Product</span></label>
+<label><input type="radio" name="fs-kind" value="service"><span>Service</span></label>
+</fieldset>
+<div class="fs-inputs">
+<label>Product or service<input id="fs-name" type="text" maxlength="80" value="Lavender candle gift box" autocomplete="off"></label>
+<label>Location<input id="fs-location" type="text" maxlength="65" value="Phase 7, Mohali" autocomplete="off"></label>
+<label>Price in rupees<input id="fs-price" type="text" inputmode="decimal" maxlength="15" value="699" autocomplete="off"></label>
+<label>What’s included<input id="fs-includes" type="text" maxlength="130" value="One candle, gift wrapping and a handwritten card" autocomplete="off"></label>
+<label>Timing or availability<input id="fs-timing" type="text" maxlength="130" value="Friday pickup between 4 and 7 pm" autocomplete="off"></label>
+</div>
+<p class="fs-error" role="status" hidden></p>
+</div>
+<div class="fs-drafts">
+<div class="fs-draft"><div><strong>Instagram caption</strong><button type="button" data-copy="fs-caption" hidden>Copy caption</button></div>
+<p id="fs-caption">Lavender candle gift box · ₹699
+Phase 7, Mohali
+One candle, gift wrapping and a handwritten card.
+Friday pickup between 4 and 7 pm.
+
+Message us on WhatsApp with the quantity and date you need. We’ll confirm availability and the total.</p></div>
+<div class="fs-draft"><div><strong>WhatsApp reply</strong><button type="button" data-copy="fs-reply" hidden>Copy reply</button></div>
+<p id="fs-reply">Thanks for asking! The price for “Lavender candle gift box” is ₹699. That includes one candle, gift wrapping and a handwritten card. Friday pickup between 4 and 7 pm. Our location is Phase 7, Mohali. How many would you like, and for which date?</p></div>
+</div>
+<p class="fs-feedback" role="status" aria-live="polite"></p>
+<noscript><p>Use the drafts above as templates. Enable JavaScript to edit and copy them here.</p></noscript>
+</section>
+
+<h2 id="section-4">Test the link from your customer’s phone</h2>
+<p>Open your Instagram profile on a phone and tap the link in your bio. If the customer just saw a lavender gift box, the first thing they should recognise is that same box. A homepage full of unrelated products makes them search twice.</p>
 <ul>
-<li>Who is this intended for?</li>
-<li>What exactly will the customer receive?</li>
-<li>What is included, and what is not?</li>
-<li>How much does it cost, or how is a quote calculated?</li>
-<li>What happens after someone requests it or places an order?</li>
+<li><strong>For a product,</strong> show the item, price, options, pickup or delivery costs and a clear way to order. Test the checkout through to the confirmation screen. The <a href="shopify-ecommerce-website-design-case-study.html">Shaya Shopify design</a> is an example of organising products for browsing.</li>
+<li><strong>For a service,</strong> show the outcome, duration, fee or quotation process and one next step. A salon in Panchkula could use “Ask for a Saturday appointment” and open a message that already names the service.</li>
 </ul>
-<p>For the illustrative kitchen example, compare these messages:</p>
-<blockquote><p><strong>Unclear:</strong> Transform your home with premium creative solutions. Contact us.</p></blockquote>
-<blockquote><p><strong>Clearer:</strong> Planning a modular kitchen for your new flat in Mohali? Request a kitchen layout consultation. Share your approximate room dimensions and preferred budget; the studio will explain the proposed next steps and consultation fee.</p></blockquote>
-<p>The second version gives the customer a reason to contact the business and tells them what to prepare. Use only information that the business can actually deliver. Do not create fake urgency, guaranteed results or unavailable discounts to make the offer seem stronger.</p>
-<h2>Step 3: Build the shortest reliable buying path</h2>
-<p>Follow the customer's journey on a phone, without using your administrative account. If the offer is for one product, the post should lead to that product or a clearly relevant collection. If it is for one service, it should lead to a focused page with scope, examples and an easy way to get in touch.</p>
-<h3>For a product business</h3>
-<ul>
-<li>Show real product images, variants, the price and what the buyer receives.</li>
-<li>Explain delivery charges, availability and applicable return information before checkout.</li>
-<li>Make the purchase button clear and test the shopping cart, payment and order confirmation.</li>
-<li>Check that the person responsible for fulfillment receives the order.</li>
-</ul>
-<h3>For a service business</h3>
-<ul>
-<li>Describe the service, whom it helps and the expected deliverables.</li>
-<li>Provide real work samples or clearly labelled demonstrations, not invented testimonials.</li>
-<li>Explain whether the first step is a call, an enquiry, an assessment or a paid booking.</li>
-<li>Test the contact form, phone and messaging links, and assign an owner to incoming enquiries.</li>
-</ul>
-<p>For a visual example of a shopping experience, explore the <a href="shopify-ecommerce-website-design-case-study.html">Shaya Shopify e-commerce homepage design case study</a>. It is a design portfolio example, not a claim about sales performance. If your existing site receives visits but enquiries do not arrive, use my <a href="website-traffic-but-no-enquiries.html">mobile enquiry checklist</a> to test the path before promoting it again.</p>
-<h2>Step 4: Use social media to answer the questions that stop a sale</h2>
-<p>Early social media marketing is not just a competition for followers. Consider what a buyer needs to know before trusting a new brand. A useful first-week content sequence could include:</p>
-<ol>
-<li><strong>Problem and solution:</strong> explain one common difficulty and the offer that addresses it.</li>
-<li><strong>Demonstration:</strong> show how the product works or what the service process involves.</li>
-<li><strong>Decision guide:</strong> answer a specific question about scope, pricing, location or delivery.</li>
-<li><strong>Behind the scenes:</strong> show a genuine working process or the people responsible for delivery.</li>
-<li><strong>Offer post:</strong> invite relevant customers to visit the product page or request a quote.</li>
-</ol>
-<p>Use Instagram or Facebook if those are places where your audience already discovers businesses like yours. For business-to-business offers, LinkedIn may be a useful channel when your target customers use it professionally. Choose channels using conversations and audience evidence rather than trying to post everywhere.</p>
-<p>Prepare branded templates for these communication jobs, but use real photographs and clear product or service details where appropriate. My <a href="social-media-marketing.html">social media management and marketing services</a> cover content planning, branded creative assets and approved publishing workflows. A calendar gives the business a practical way to assign responsibility and maintain its presence.</p>
-<h2>Step 5: Start conversations without spamming people</h2>
-<p>Give relevant people an easy way to discover the offer. Share an appropriate announcement with existing business contacts, customers who have agreed to receive updates or communities where promotional posts are permitted. Respond to people who have expressed interest or asked a relevant question. Do not send bulk unsolicited messages or repeatedly contact someone who has not agreed to continue.</p>
-<p>For a person who asks about the kitchen consultation, an appropriate first reply might be:</p>
-<blockquote><p>Thanks for getting in touch. Is the kitchen for a new flat or an existing renovation? If you can share the approximate dimensions and your preferred locality, we can explain the consultation options and what is needed for a quotation.</p></blockquote>
-<p>The reply answers the enquiry by moving the conversation toward a specific decision. If the question needs clarification from the business owner, confirm the information instead of guessing.</p>
-<p>If someone wants more time, ask whether a follow-up would be welcome and agree when it should happen. Let the customer decline without pressure.</p>
-<h2>A seven-day first-sale action plan</h2>
-<p>Use this as an initial testing schedule, not a promise of a sale in seven days. Adjust it to the buying cycle, available resources and the type of business.</p>
-<ol>
-<li><strong>Day 1 — Research:</strong> choose one customer group and talk to willing potential buyers. Write down their main questions.</li>
-<li><strong>Day 2 — Offer:</strong> define one product or service, its scope, pricing approach and next step.</li>
-<li><strong>Day 3 — Buying path:</strong> create or improve the relevant landing page. Complete a test checkout or enquiry on a phone.</li>
-<li><strong>Day 4 — Content:</strong> design three useful branded posts covering a problem, a demonstration and an offer.</li>
-<li><strong>Day 5 — Distribution:</strong> publish approved content and share it through relevant, permission-based channels.</li>
-<li><strong>Day 6 — Conversations:</strong> review messages, answer questions, route enquiries and follow up where agreed.</li>
-<li><strong>Day 7 — Review:</strong> record what happened. Identify the biggest obstacle and make one specific improvement before repeating the cycle.</li>
-</ol>
-<h2>The first-sale measurement sheet</h2>
-<p>Keep a simple spreadsheet instead of building a complex reporting system at the beginning. Record the customer source, the offer they saw, the relevant visits, genuine conversations, qualified enquiries, proposals or checkout attempts, and payments confirmed. Exclude test messages and duplicate enquiries.</p>
-<p>Consider this hypothetical example: 100 relevant visits lead to 10 contact attempts, four genuine conversations, two suitable enquiries and one paid order. That is a 1% visit-to-sale rate for this example, not a benchmark or an expected result. The useful question is where and why other interested customers stopped.</p>
-<ul>
-<li><strong>No relevant visits:</strong> review audience selection and distribution.</li>
-<li><strong>Visits but no interest:</strong> check whether the offer and page answer the audience's actual questions.</li>
-<li><strong>Enquiries but no suitable customers:</strong> clarify who the offer is for and any service-area requirements.</li>
-<li><strong>Suitable enquiries but no orders:</strong> review pricing clarity, delivery details, trust signals and the replies customers receive.</li>
-<li><strong>One genuine sale:</strong> record what the buyer needed and what enabled the transaction. Ask for feedback only with permission.</li>
-</ul>
-<h2>Should you spend money on ads before your first sale?</h2>
-<p>Paid promotion can be useful for testing an offer, but it cannot compensate for a broken buying path or an offer customers do not understand. Set a test budget the business can afford to lose, define the goal and check tracking and checkout or enquiry delivery first. Advertising costs, tools and the scope of ongoing management should be agreed before campaigns begin.</p>
-<p>Understand your basic unit economics. For an illustrative physical product priced at ₹1,000, suppose the product, packaging, delivery and payment-related variable costs add up to ₹650. The remaining ₹350 is the contribution available before acquisition costs, taxes where applicable, overhead and profit. Spending ₹400 to acquire that one order would leave a negative ₹50 contribution in this simplified example. Actual businesses must also account for returns and all their other applicable costs.</p>
-<p>Use your own verified numbers, set a limit and stop or revise a test if it is not providing useful evidence. For broader campaign planning and website improvements, see my <a href="digital-marketing-seo.html">digital marketing and SEO services</a>.</p>
-<h2>What to do after the first sale</h2>
-<p>Deliver what was promised, confirm that the customer received it and ask what made their decision easier. If a customer agrees, their feedback can help improve the offer and content. Never manufacture reviews or imply a first buyer represents all future customers.</p>
-<p>Repeat the successful process with another relevant customer, then compare the results. The goal is to learn whether the offer can be sold repeatedly and fulfilled reliably, rather than to increase spending because a single order arrived.</p>
-<h2>Frequently asked questions</h2>
-<h3>Can I get a first sale without a large advertising budget?</h3>
-<p>It is possible to start with useful content, existing relationships and permission-based distribution. The result depends on the offer, the audience and the ability to reach them. A large following is not a requirement for starting customer research.</p>
-<h3>Do I need a full website for my first customer?</h3>
-<p>A focused landing page or a suitable existing store may be enough when it explains the offer and provides a reliable buying or enquiry path. A larger site can be considered as the business needs more products, services and functionality.</p>
-<h3>How long will it take to make my first online sale?</h3>
-<p>There is no reliable universal timeline. A simple product, a high-value project and an enterprise service have different buying cycles. Use the first seven days to collect evidence and fix obstacles, not as a deadline that guarantees revenue.</p>
-<h2>Plan your first customer journey with Mangat Singh</h2>
-<p>If you are launching a new business in Chandigarh, Mohali, Panchkula or elsewhere, begin with the offer and the journey you want a customer to complete. Through my work at SHARVIX Studio, my team and I can help design a focused business website, branded social content and a marketing workflow according to your agreed scope.</p>
-<p>Explore my <a href="web-design-development.html">website design and development services</a> and <a href="social-media-marketing.html">social media management services</a>. If you want to discuss a specific launch, <strong><a href="contact.html#project-form">contact Mangat Singh</a></strong> and share your product or service, target customer, current website and the next action you want visitors to take.</p>
-<p><em>Cover visual: AI-generated illustrative business scene.</em></p>`
+<p>Ask a friend to try it without instructions. Watch where they pause. If a test message never reaches the right phone, work through this <a href="website-traffic-but-no-enquiries.html">mobile enquiry checklist</a> before you promote the offer.</p>
+
+<h2 id="section-5">Find the first few conversations</h2>
+<p>Start with people who have already asked about the item or agreed to hear about it. Share the offer in a relevant local group if its rules allow business posts. Include the price and area in the post itself so people can decide whether it’s worth opening the link.</p>
+<p>For the candle shop, I’d use three posts in the first week. Show the finished gift, film the wrapping and explain how to collect it. Give each post the same destination. If somebody asks whether a card is included, put that answer beside the photo and use it in your next post.</p>
+
+<h2 id="section-6">Turn “Price?” into a confirmed order</h2>
+<p>Here’s how the conversation could continue. Notice when the seller checks the details and when the customer gets a total.</p>
+<div class="fs-chat" role="group" aria-label="Example WhatsApp conversation">
+<div><strong>Customer</strong><p>Price? Can I get two by Friday?</p></div>
+<div><strong>Seller</strong><p>Yes, ₹699 each including wrapping and a card. Two come to ₹1,398. You can collect them in Phase 7 from 4 to 7 pm on Friday. Would that work?</p></div>
+<div><strong>Customer</strong><p>5 pm works. Can you put a different name on each card?</p></div>
+<div><strong>Seller</strong><p>Of course. Please send the two names and check the spelling. I’ll share the order summary and payment details, then confirm your pickup once payment comes through.</p></div>
+</div>
+<p>Before asking for payment, agree on the item, quantity, total, delivery or pickup, and any change or cancellation terms. Once paid, send a confirmation the customer can find again. Include the pickup address and whom to call if they’re running late.</p>
+<p>If the buyer needs time, ask whether a reminder would help. A useful follow-up, if they agree, is “You mentioned Friday pickup. Would you like me to check whether the 5 pm slot is still open?” Leave the decision with them.</p>
+
+<h2 id="section-7"><span id="seven-day-plan">Your seven-day plan</span></h2>
+<p>Use the week to test one offer. A sale may take longer. Tick off the steps as you go.</p>
+<div class="fs-week" role="group" aria-label="Seven-day first sale checklist">
+<div class="fs-progress" hidden><output id="fs-done" for="fs-day1 fs-day2 fs-day3 fs-day4 fs-day5 fs-day6 fs-day7">0 of 7 days complete</output><progress max="7" value="0" aria-label="Days completed"></progress></div>
+<label><input id="fs-day1" type="checkbox"><span><strong>Day 1 · Ask a buyer</strong>Find out what they checked the last time they bought something similar.</span></label>
+<label><input id="fs-day2" type="checkbox"><span><strong>Day 2 · Choose your offer</strong>Set a price, define what’s included and write the next step.</span></label>
+<label><input id="fs-day3" type="checkbox"><span><strong>Day 3 · Test the order</strong>Open the link on a phone and confirm a test enquiry arrives.</span></label>
+<label><input id="fs-day4" type="checkbox"><span><strong>Day 4 · Show the details</strong>Take one clear photo and record a short demo of what the buyer gets.</span></label>
+<label><input id="fs-day5" type="checkbox"><span><strong>Day 5 · Share it</strong>Post where your intended customers already look for this kind of offer.</span></label>
+<label><input id="fs-day6" type="checkbox"><span><strong>Day 6 · Reply and quote</strong>Answer the actual question, confirm the total and agree on the next step.</span></label>
+<label><input id="fs-day7" type="checkbox"><span><strong>Day 7 · Review the results</strong>Count enquiries, quotes and payments. Pick one thing to change for week two.</span></label>
+</div>
+<p class="fs-note">Your checklist is for this visit. Take a screenshot if you want to keep it.</p>
+
+<h2 id="section-8">Where did the sale stop?</h2>
+<p>Imagine that 40 people visited your offer, six sent genuine enquiries, three asked for quotes and nobody paid. Before chasing another 40 visits, read the last question in each of those three conversations. If two people asked about delivery to Zirakpur and never got a clear price, that’s a specific fix to test.</p>
+<div class="fs-check">
+<details><summary>People saw the post but didn’t visit</summary><p>Make the next action visible. Try showing the item, starting price and location in the first frame, then point to the exact link in your profile.</p></details>
+<details><summary>People visited but didn’t enquire</summary><p>Open the page on mobile. Can you see the item from the post, the cost and how to buy it? Test the WhatsApp number and form yourself.</p></details>
+<details><summary>People asked for prices and went quiet</summary><p>Read your reply from the buyer’s point of view. Include what the price covers, any extra charges and when the work or delivery can happen. Ask one question they can answer quickly.</p></details>
+<details><summary>Someone agreed but didn’t pay</summary><p>Check that the final total matches the quote, the payment instructions work and the customer knows how to get a receipt. Follow up only if they’ve agreed.</p></details>
+</div>
+
+<h2 id="section-9">Should you run ads yet?</h2>
+<p>First check that a person can complete the order and that you know what each order costs you. For example, if a ₹699 box costs ₹450 to make, pack and fulfil, ₹249 remains before advertising, overheads and other expenses. A ₹300 ad cost for one such order would already put it ₹51 behind. Use your own costs before deciding how much to test.</p>
+
+<h2 id="section-10">After the first payment</h2>
+<p>Deliver what you promised. Ask the customer what helped them decide and what nearly stopped them. Get permission before sharing their words or photos. Then repeat the offer with another buyer and see whether the same detail helps.</p>
+
+<h2 id="section-11">Do you need a full website to start?</h2>
+<p>One offer can work with a clear product page or a single landing page. If you already have a working checkout, start there. A larger website makes sense when customers need to browse several collections, compare services or find different locations.</p>
+<p>To see how that works for a salon, café, clinic or property business, <a href="website-social-media-packages-chandigarh-mohali.html#business-demos">try the six local business demos</a>. Each shows the post, the page and the question a customer can send.</p>
+
+<h2 id="section-12">Want help with your first offer?</h2>
+<p>Send me your website or Instagram link, your city and the question buyers keep asking. In a free consultation, we can look at one post and the page it opens, then decide what to change first.</p>
+<div class="fs-consult">
+<span class="fs-label">Mangat Singh · UI/UX designer, Mohali</span>
+<h3>One landing page and eight social posts</h3>
+<p>My <strong>Starter package costs ₹4,999/month</strong>. It includes four website edits and five new listings each month, plus hosting, maintenance, social media management, a WhatsApp button and an enquiry form.</p>
+<div class="fs-links"><a class="fs-button" href="https://wa.me/918360631515?text=Hi%20Mangat%2C%20I%20read%20your%20first%20sale%20guide.%20Can%20we%20review%20my%20offer%20and%20landing%20page%20in%20a%20free%20consultation%3F" target="_blank" rel="noopener">Chat with Mangat on WhatsApp ↗</a><a href="contact.html?service=web-design-development&amp;plan=starter#project-form">Request a Starter quote</a></div>
+<p class="fs-terms">Payment is monthly in advance. A 12-month minimum applies when there is no separate website build fee. Applicable taxes and approved extras are separate. Your written quote confirms the scope. <a href="subscription-payment-policy.html">View Terms &amp; Conditions</a> · <a href="web-design-development.html#monthly-plans">Compare all plans</a></p>
+</div>
+<p class="fs-note">Cover illustration created with AI.</p>`
     },
     {
         slug: "real-estate-website-design-chandigarh-mohali",
