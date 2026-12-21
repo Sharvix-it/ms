@@ -39,3 +39,42 @@
 .about-page main a:focus-visible{outline:3px solid #b285f6;outline-offset:4px}
 @media(max-width:900px){.about-page .about-hero{padding:36px 0 58px}.about-page .about-hero-grid{gap:24px}.about-page .about-story{gap:26px;padding:40px 0}.about-page .about-stats>div{padding:3px 9px}.about-page .about-stats>div span{font-size:11px}.about-page .about-work-link{font-size:12px;gap:5px}.about-page .about-cta-inner{align-items:flex-start;flex-wrap:wrap}}
 @media(max-width:680px){.about-page .about-hero-grid,.about-page .about-story{grid-template-columns:1fr}.about-page .about-hero{padding:30px 0 53px}.about-page .about-hero h1{font-size:36px}.about-page .about-crumb{margin-bottom:18px}.about-page .about-hero-photo{aspect-ratio:16/10;border-radius:15px}.about-page .about-stats{grid-template-columns:1fr 1fr;border-radius:12px;padding:9px;margin-top:-25px}.about-page .about-stats>div{padding:14px 3px}.about-page .about-stats>div:nth-child(2){border-right:0}.about-page .about-stats>div:nth-child(1),.about-page .about-stats>div:nth-child(2){border-bottom:1px solid #e9e0f2}.about-page .about-work-link{min-height:81px}.about-page .about-story{padding:35px 0;gap:22px}.about-page .about-story-reverse .about-photo{grid-row:1}.about-page .about-photo{border-radius:13px}.about-page .about-story h2{margin-bottom:12px}.about-page .about-cta{padding:32px 0}.about-page .about-cta .btn{width:100%;justify-content:center}}
+
+/* Mangat Singh's selected projects and service areas. */
+.ms-about-actions,.ms-project-heading,.ms-work-links {display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px}
+.ms-about-actions a:last-child {color:#f5ecff;font-size:14px;font-weight:600;padding-block:11px}
+.ms-about-actions a:last-child:hover,.ms-work-links a:hover,.ms-regions a:hover {text-decoration:underline;text-underline-offset:4px}
+.ms-selected,.ms-locations {padding-block:clamp(36px,5vw,64px)}
+.ms-selected {scroll-margin-top:78px;border-bottom:1px solid #e8e1f0}
+.ms-project-heading {justify-content:space-between;margin-bottom:24px}
+.ms-project-heading h2,.ms-locations h2 {color:#21152f;font-size:clamp(25px,2.5vw,36px);letter-spacing:-.7px;line-height:1.25}
+.ms-selected .portfolio-details p,.ms-locations p {color:#534a61;line-height:1.75;font-size:14px}
+.ms-work-links {justify-content:space-between;margin-top:auto;gap:0 14px;padding-top:6px;border-top:1px solid #eee9f6}
+.ms-work-links a,.ms-regions a {font-size:14px;font-weight:600;color:#6223ae;display:inline-flex;align-items:center;min-height:44px}
+.ms-selected .portfolio-details {padding-bottom:10px}
+.ms-selected .portfolio-details p {margin-bottom:8px}
+.ms-selected .portfolio-cover:focus-visible {outline-offset:-4px}
+.about-page .about-reasons a {text-decoration:underline;text-underline-offset:3px;color:#6424b9}
+.ms-locations {background:linear-gradient(180deg,#faf7ff,#fff);border-top:1px solid #eee6fb}
+.ms-regions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin:28px auto 20px}
+.ms-regions>div {display:flex;flex-direction:column;border-top:2px solid #d8c4fb;padding-top:18px;gap:9px;align-items:flex-start}
+.ms-regions h3 {font-size:18px;line-height:1.4;color:#24143b}
+.ms-regions a {margin-top:auto}
+.ms-remote {padding-top:22px;border-top:1px solid #e8dff3;max-width:1050px}
+.ms-remote strong {color:#2e164d}
+@media (min-width:851px) and (max-width:980px){.ms-selected .portfolio-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ms-work-links a{font-size:13px}}
+@media (max-width:850px){
+    .ms-regions,.ms-selected .portfolio-grid {grid-template-columns:1fr}
+    .ms-regions {gap:14px}
+    .ms-work-links {gap:0 8px}
+}
+@media (min-width:590px) and (max-width:850px){
+    .ms-selected .portfolio-card {display:grid;grid-template-columns:39% 1fr;align-items:center}
+    .ms-selected .portfolio-cover {height:auto;align-self:center}
+}
+@media (max-width:580px){
+    .ms-project-heading {gap:5px;margin-bottom:20px}
+    .ms-about-actions {gap:10px 16px}
+    .ms-about-actions .btn {padding-inline:20px}
+    .ms-locations,.ms-selected {padding-block:34px}
+}

@@ -5,6 +5,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | Canonical page | Primary search intent | Related topics |
 |---|---|---|
 | / | Hire a UI/UX designer and web developer in Mohali | Chandigarh, personal portfolio, freelancer, digital design partner |
+| about.html | Mangat Singh website design portfolio and UI/UX experience | Mohali studio, Chandigarh web design, Behance projects, service areas and remote projects |
 | ui-ux-design.html | UI/UX design services in Mohali and Chandigarh | user research, Figma wireframes, interactive prototypes, usability |
 | web-design-development.html | Website design and development in Mohali | responsive website, business website, ecommerce, landing page, website redesign |
 | mobile-app-design.html | Mobile app UI/UX design services | iOS and Android UI, Figma mobile app design, app wireframes |
