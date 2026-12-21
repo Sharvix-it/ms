@@ -4,9 +4,16 @@
     const form = document.querySelector('.project-enquiry-form');
     if (!form) return;
     const service = document.getElementById('enquiry-service');
-    const requestedService = new URLSearchParams(window.location.search).get('service');
+    const params = new URLSearchParams(window.location.search);
+    const requestedService = params.get('service');
     const preset = {"product-design":"Digital Product Design","web-design-development":"Website Design & Development","mobile-app-design":"Mobile App Design","dashboard-design":"Admin Panel & Dashboard Design","design-strategy":"UX Research & Design Strategy","ui-ux":"UI/UX Design","ui-ux-design":"UI/UX Design","blockchain-web3-design":"Blockchain & Cryptocurrency Website","graphic-design-branding":"Graphic Design & Branding","social-media-marketing":"Social Media Marketing","digital-marketing-seo":"Digital Marketing & SEO"};
     if (service && !service.value && Object.prototype.hasOwnProperty.call(preset, requestedService)) service.value = preset[requestedService];
+    const plan = params.get('plan');
+    const plans = {starter: 'Starter', professional: 'Professional', enterprise: 'Enterprise'};
+    const details = document.getElementById('enquiry-message');
+    if (requestedService === 'web-design-development' && Object.prototype.hasOwnProperty.call(plans, plan) && details && !details.value) {
+        details.value = 'I’m interested in the ' + plans[plan] + ' monthly website and social media package. Please share the scope and a quotation.';
+    }
     const status = document.getElementById('enquiry-status');
     const button = document.getElementById('enquiry-submit');
     const nativeButton = document.getElementById('enquiry-native');
