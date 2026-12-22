@@ -22,6 +22,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | professional-social-media-management-for-businesses.html | What social media management includes for businesses | brand consistency, publishing and page management |
 | how-to-get-your-first-sale-online.html | How to get your first sale online | Instagram captions, WhatsApp price replies, first paying customer and seven-day checklist |
 | website-social-media-packages-chandigarh-mohali.html | Monthly website and social media packages in Chandigarh and Mohali | landing page, WhatsApp enquiries, Starter pricing and monthly service scope |
+| digital-marketing-strategies-for-real-estate-businesses.html | Digital marketing strategies for real estate businesses | property leads, local SEO, social media, WhatsApp, CRM, site visits |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
