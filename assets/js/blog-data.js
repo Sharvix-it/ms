@@ -145,7 +145,7 @@ window.BLOG_POSTS = [
 <p>I'm Mangat Singh, a UI/UX designer and web developer based near Chandigarh. Through SHARVIX Studio, my team and I help businesses develop professional websites, branded content and digital marketing strategies based on their agreed requirements.</p>
 <p>Explore my <a href="web-design-development.html">website design and development services</a>, <a href="social-media-marketing.html">social media management and marketing services</a> and <a href="digital-marketing-seo.html">digital marketing and SEO services</a>.</p>
 <p><strong><a href="contact.html#project-form">Discuss your real estate marketing project</a></strong> with Mangat Singh. Share your business type, service area, website and the types of property enquiries you want to receive.</p>
-<p><em>Featured cover: AI-generated illustrative office scene, not a client or specific property.</em></p>`
+`
     },
     {
         slug: "website-social-media-packages-chandigarh-mohali",
