@@ -46,3 +46,9 @@ Website kisi aur address par live ho to in files mein address badal dena:
 - Generator title, canonical, indexable robots, author + article + breadcrumb schema, share image, sitemap aur **server-rendered blog listing** refresh karta hai. Content ke andar relevant service / original project links manually add karein.
 - Post data mein coverWidth aur coverHeight de sakte hain, especially SVG cover ke liye. Published date genuine rakhein; dateModified sirf meaningful content revision par update karein.
 - Publish se pehle `python3 tools/seo/audit.py` run karein. Targets: `tools/seo/KEYWORD-MAP.md`.
+
+## Public-facing content and images
+- Keep image presentation clean; do not include image-generation notes, production captions, editorial workflow labels or internal QA text in published pages or article bodies.
+- Use accurate, natural ALT descriptions and do not imply that generic imagery depicts actual clients, staff, offices or specific properties. Preserve necessary image attribution and informative context.
+- Keep genuine portfolio credits, educational examples, interactive preview labels and factual pricing qualifications where they help readers understand the content.
+- Keep internal editorial and production notes in review materials, not on the public site.
