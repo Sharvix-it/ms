@@ -24,6 +24,8 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | website-social-media-packages-chandigarh-mohali.html | Monthly website and social media packages in Chandigarh and Mohali | landing page, WhatsApp enquiries, Starter pricing and monthly service scope |
 | digital-marketing-strategies-for-real-estate-businesses.html | Digital marketing strategies for real estate businesses | property leads, local SEO, social media, WhatsApp, CRM, site visits |
 
+| linkedin-marketing-for-b2b-businesses.html | LinkedIn marketing for B2B businesses | LinkedIn company page management, branded posts, 30-day calendar, engagement and B2B enquiries |
+
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
 - Add new static blog pages to the blog index, blog data and sitemap; retain static links when enhancing with JavaScript.
