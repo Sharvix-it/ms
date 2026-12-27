@@ -1,0 +1,101 @@
+/* Interactive counter check and enquiry on the pharmacy guide. */
+.b-prose .pharmacy-links,
+.b-prose .pharmacy-check .actions,
+.b-prose .pharmacy-brief .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.b-prose .pharmacy-links a,
+.b-prose .pharmacy-check .actions > *,
+.b-prose .pharmacy-brief .actions a {
+    padding: 13px 19px;
+    border-radius: 28px;
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    font-weight: 600;
+    font-size: .91em;
+    line-height: 1.4;
+    border: 1px solid var(--primary);
+    text-decoration: none;
+    cursor: pointer;
+}
+.b-prose .pharmacy-links a + a,
+.b-prose .pharmacy-check .actions button,
+.b-prose .pharmacy-brief .actions a.alt {
+    background: #fff;
+    color: var(--primary-dark);
+    border-color: #c7b4df;
+}
+.b-prose .pharmacy-links a:hover,
+.b-prose .pharmacy-check .actions > :hover,
+.b-prose .pharmacy-brief .actions a:hover {
+    background: var(--primary-dark);
+    color: #fff;
+}
+.b-prose :is(.pharmacy-links,.pharmacy-check,.pharmacy-brief) :focus-visible {
+    outline: 3px solid #0e827d;
+    outline-offset: 4px;
+}
+.b-prose :is(.pharmacy-check,.pharmacy-brief) {
+    background: var(--bg-soft);
+    border: 1px solid #dfd6ee;
+    border-radius: 18px;
+    padding: clamp(16px,3vw,30px);
+    font-size: 1rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+.pharmacy-check fieldset { border: none; min-inline-size: 0; }
+.pharmacy-check legend { font-weight: 600; color: var(--primary-dark); padding-bottom: 10px; }
+.pharmacy-check label {
+    display: flex;
+    gap: 12px;
+    padding-block: 14px;
+    align-items: flex-start;
+    border-top: 1px solid #e7e2ef;
+    cursor: pointer;
+}
+.pharmacy-check input {
+    accent-color: var(--primary);
+    flex: 0 0 21px;
+    width: 21px;
+    height: 21px;
+    margin-top: 3px;
+    cursor: pointer;
+}
+.pharmacy-check .note, .pharmacy-brief .note { font-size: .875rem; color: #504c64; }
+.pharmacy-check .note { margin: .45em 0 1.2em; }
+.pharmacy-brief .note { margin-top: 1.2em; }
+.pharmacy-download { font-size: .95em; }
+.pharmacy-brief label { display: block; font-weight: 600; color: var(--dark); }
+.pharmacy-brief select {
+    display: block;
+    font: inherit;
+    color: var(--dark);
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #c8bddb;
+    border-radius: 8px;
+    background: #fff;
+    margin: .38em 0 1em;
+    padding: .65em;
+}
+.pharmacy-brief #message {
+    background: #fff;
+    border-left: 3px solid var(--primary);
+    padding: 1em;
+    margin-bottom: 1em;
+}
+@media(max-width: 620px) {
+    .b-prose .pharmacy-links a,
+    .b-prose .pharmacy-check .actions > *,
+    .b-prose .pharmacy-brief .actions a { width: 100%; }
+    .pharmacy-brief select { white-space: normal; }
+}
+@media print {
+    .pharmacy-links, .pharmacy-brief #selector, .pharmacy-check .actions { display: none !important; }
+    .pharmacy-brief, .pharmacy-check { break-inside: avoid; }
+}
