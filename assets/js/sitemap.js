@@ -4,6 +4,8 @@
     const sections = [...document.querySelectorAll('[data-group]')];
     const status = document.getElementById('map-count');
     const empty = document.querySelector('.map-empty');
+    const clear = document.querySelector('.map-clear');
+    const format = new Intl.DateTimeFormat('en-GB', {day:'2-digit', month:'short', year:'numeric', timeZone:'UTC'});
     let filter = 'all';
 
     const normalise = value => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -24,6 +26,20 @@
             section.querySelector('h2 span').textContent = matches;
             count += matches;
         }
+        clear.hidden = !search.value;
+        for (const button of buttons) {
+            const group = button.dataset.filter;
+            const total = (group === 'all' ? sections : sections.filter(section => section.dataset.group === group))
+                .reduce((sum, section) => sum + section.querySelectorAll('li').length, 0);
+            button.querySelector('.map-filter-count').textContent = total;
+            if (group === 'all') document.getElementById('map-total').textContent = total;
+        }
+        const updated = [...document.querySelectorAll('.map-section time')].map(time => time.dateTime).sort().pop();
+        const stamp = document.getElementById('map-updated');
+        if (updated && !Number.isNaN(Date.parse(updated))) {
+            stamp.dateTime = updated;
+            stamp.textContent = format.format(new Date(updated));
+        } else stamp.parentElement.hidden = true;
         status.textContent = count + (count === 1 ? ' page' : ' pages');
         empty.hidden = count > 0;
     }
@@ -36,11 +52,17 @@
 
     for (const button of buttons) button.addEventListener('click', () => setFilter(button.dataset.filter));
     search.addEventListener('input', showPages);
+    clear.addEventListener('click', () => {
+        search.value = '';
+        showPages();
+        search.focus();
+    });
     empty.querySelector('button').addEventListener('click', () => {
         search.value = '';
         setFilter('all');
         search.focus();
     });
+    document.querySelector('.map-side').hidden = false;
     document.querySelector('.map-filters').hidden = false;
     showPages();
 
@@ -60,7 +82,6 @@
         }
         if (!records.size) return;
         const rows = new Map([...document.querySelectorAll('.map-section a')].map(a => [a.pathname, a]));
-        const format = new Intl.DateTimeFormat('en-GB', {day:'2-digit', month:'short', year:'numeric', timeZone:'UTC'});
 
         // New blog pages can appear in the XML between static directory updates.
         const titles = new Map();
@@ -84,7 +105,14 @@
                 a.href = new URL(path, location.origin).href;
                 const title = document.createElement('span');
                 title.textContent = titles.get(path) || path.slice(1).replace(/\.html$/, '').replace(/-/g, ' ');
-                a.append(title);
+                title.className = 'map-title';
+                const copy = document.createElement('span');
+                copy.className = 'map-link-copy';
+                const route = document.createElement('span');
+                route.className = 'map-path';
+                route.textContent = path;
+                copy.append(title, route);
+                a.append(copy);
                 row.append(a);
                 document.querySelector('[data-group="' + group + '"] ul').prepend(row);
             }

@@ -1,107 +1,69 @@
-/* Present the standard sitemap elements directly without browser-side XSLT. */
-@font-face {font-family:Poppins;src:url(../fonts/sitemap/Poppins_400Regular.woff) format("woff");font-display:swap}
-@font-face {font-family:Poppins;font-weight:700;src:url(../fonts/sitemap/Poppins_700Bold.woff) format("woff");font-display:swap}
+/* Keep this XML a standard, machine-readable sitemap while styling the browser view. */
+@font-face{font-family:Poppins;src:url(../fonts/sitemap/Poppins_400Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(../fonts/sitemap/Poppins_700Bold.woff) format("woff");font-weight:700;font-display:swap}
 urlset {
-  --inset: clamp(17px, 3.4vw, 42px);
-  --gutter: clamp(12px, 4.7vw, 74px);
-  display:flex;
-  flex-direction:column;
-  position:relative;
-  margin:0 auto;
-  padding:38px var(--gutter) 70px;
-  max-width:1110px;
-  color:#252137;
-  background:#f8f8fc;
-  font:400 15px/1.55 Poppins, Arial, sans-serif;
+  --inset:clamp(18px,4vw,46px);
+  --gutter:clamp(14px,4vw,64px);
+  --hero-height:220px;
+  box-sizing:border-box;
+  display:flex;flex-direction:column;
+  position:relative;margin:0 auto;padding:32px var(--gutter) 64px;max-width:1310px;
+  color:#2c203e;background:#fff;font:400 14px/1.6 Poppins,Arial,sans-serif;
   counter-reset:pages;
 }
 urlset::before {
   content:"XML Sitemap";
   box-sizing:border-box;
-  display:flex;
-  align-items:center;
-  height:200px;
-  padding:57px var(--inset) 0;
-  margin-bottom:26px;
-  background:url(../images/logo-mark.png) var(--inset) 49px / 66px auto no-repeat,
-    url(../images/sitemap/branches.svg) right 3% center / auto 94% no-repeat,
-    linear-gradient(108deg,#fff 15%,#f5f1ff 65%,#ece5ff);
-  border:1px solid #e4dbf8;
-  border-radius:22px;
-  font-size:clamp(32px,4.4vw,54px);
-  font-weight:700;
-  line-height:1.1;
-  letter-spacing:-.05em;
-  color:#211442;
+  display:flex;align-items:center;height:var(--hero-height);flex-shrink:0;
+  padding:20px var(--inset) 0;margin-bottom:26px;border-radius:22px;
+  color:#fff;
+  background:radial-gradient(ellipse at 100% 12%,#7131cf 0%,transparent 56%),
+    linear-gradient(118deg,#25143f,#38206b 78%,#4d2495);
+  font-size:clamp(37px,4.8vw,60px);font-weight:700;line-height:1.12;letter-spacing:-.04em;
 }
 urlset::after {
-  content:"Mangat Singh   /   " counter(pages) " pages";
-  white-space:pre;
-  position:absolute;
-  left:calc(var(--gutter) + var(--inset) + 83px);
-  top:95px;
-  color:#631fc3;
-  font-size:13px;
-  font-weight:700;
-  letter-spacing:.075em;
-  text-transform:uppercase;
+  content:"MANGAT SINGH  /  " counter(pages) " PUBLISHED URLS";
+  color:#e6d8ff;font-size:12px;font-weight:700;letter-spacing:.09em;
+  position:absolute;left:calc(var(--gutter) + var(--inset));top:85px;
 }
 url {
-  counter-increment:pages;
-  display:grid;
-  align-items:center;
-  grid-template-columns:42px minmax(0,1fr) 160px;
-  gap:20px;
-  padding:18px var(--inset);
-  background:#fff;
-  border:1px solid #e4dff0;
-  border-top:none;
+  counter-increment:pages;box-sizing:border-box;
+  display:grid;align-items:center;grid-template-columns:42px minmax(0,1fr) minmax(124px,auto);
+  gap:18px;min-height:77px;padding:16px 27px;border:1px solid #e8e3ef;border-top:0;background:#fff;
 }
-url:first-of-type {border-top:1px solid #e4dff0;border-radius:18px 18px 0 0}
-url:last-of-type {border-radius:0 0 18px 18px}
-url:hover {background:#f4f0ff}
-url::before {
+url:first-of-type{border-top:1px solid #e8e3ef;border-radius:16px 16px 0 0}
+url:last-of-type{border-radius:0 0 16px 16px}
+url:nth-of-type(even){background:#fcfbfe}
+url:hover{background:#f6f0ff}
+url::before{
   content:counter(pages,decimal-leading-zero);
-  color:#6734bd;
-  font:700 13px/36px Poppins, Arial, sans-serif;
-  text-align:center;
-  background:#f3eeff;
-  border-radius:10px;
+  color:#6522c0;background:#f0e9ff;border-radius:8px;
+  font:700 12px/36px Poppins,Arial,sans-serif;text-align:center;
 }
-loc {display:block;overflow-wrap:anywhere;user-select:all;cursor:text}
-lastmod {display:block;text-align:right;white-space:nowrap;color:#58526d;font-size:13px;font-variant-numeric:tabular-nums}
-lastmod::before {content:"Updated  ";color:#675f77;font-size:.92em;white-space:pre}
-priority,changefreq {display:none}
-@media (max-width:860px) {
-  urlset::before {background-size:66px auto,43% auto,cover}
-  url {padding-inline:22px;grid-template-columns:38px minmax(0,1fr) 100px;gap:14px}
-  lastmod::before {display:block}
+loc{font-weight:400;color:#37205d;display:block;overflow-wrap:anywhere;user-select:all;cursor:text}
+lastmod{display:block;text-align:right;color:#37294e;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+lastmod::before{display:block;content:"Last updated";font-size:11px;color:#857992;margin-bottom:2px}
+priority,changefreq{display:none}
+@media(max-width:850px){
+  url{grid-template-columns:36px minmax(0,1fr) minmax(95px,auto);padding:16px 19px;gap:12px}
 }
-@media (max-width:650px), (max-device-width:650px) and (min-width:800px) {
-  urlset {padding-top:18px;padding-bottom:32px;font-size:14px}
-  urlset::before {
-    height:145px;padding-top:41px;margin-bottom:14px;border-radius:16px;
-    background-position:var(--inset) 27px,right 1% bottom 12px,center;
-    background-size:52px auto,34% auto,cover;
-    font-size:clamp(25px,6.8vw,34px);
-  }
-  urlset::after {top:51px;left:calc(var(--gutter) + var(--inset) + 63px);font-size:11px}
-  url {grid-template-columns:31px minmax(0,1fr);align-items:start;gap:6px 12px;padding:16px 14px}
-  url::before {grid-row:span 2;font-size:12px;line-height:31px}
-  lastmod {grid-column:2;text-align:left;font-size:12px}
-  lastmod::before {display:inline}
+@media(max-width:650px),(max-device-width:650px) and (min-width:800px){
+  urlset{--hero-height:153px;padding-top:18px;padding-bottom:36px;font-size:13px}
+  urlset::before{border-radius:16px;margin-bottom:16px;padding-top:19px;font-size:clamp(28px,7.7vw,38px)}
+  urlset::after{top:54px;font-size:10px;letter-spacing:.05em}
+  url{grid-template-columns:32px minmax(0,1fr);align-items:start;gap:6px 11px;padding:14px 12px;min-height:0}
+  url::before{grid-row:span 2;font-size:11px;line-height:32px}
+  lastmod{grid-column:2;text-align:left;font-size:11px}
+  lastmod::before{display:inline;content:"Last updated  ";font-size:11px;white-space:pre}
 }
-@media (max-width:400px) {
-  urlset::before {background-size:52px auto,0 0,cover;height:134px}
+/* Mobile XML documents may lack a normal viewport declaration. */
+@media(max-device-width:650px) and (min-width:800px){
+  urlset{zoom:2.45;--gutter:16px;--inset:20px}
+  urlset::before{font-size:30px}
 }
-/* XML documents can use a desktop viewport on phones. */
-@media (max-device-width:650px) and (min-width:800px) {
-  urlset {zoom:2.45;--gutter:16px;--inset:18px}
-  urlset::before {font-size:28px;background-size:52px auto,31% auto,cover}
-}
-@media print {
-  urlset {padding:0;font-size:11pt}
-  urlset::before {height:auto;padding:8mm 0;font-size:24pt;background:none}
-  urlset::after {top:12mm;left:auto;right:5mm}
-  url {break-inside:avoid;padding:7px 12px}
+@media print{
+  urlset{padding:0;font-size:10pt}
+  urlset::before{height:auto;padding:8mm 0 2mm;background:none;color:#25143f;font-size:24pt}
+  urlset::after{position:static;color:#25143f;margin:0 0 5mm}
+  url{break-inside:avoid;min-height:0;padding:7px 12px}
 }

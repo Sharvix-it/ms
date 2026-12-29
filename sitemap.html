@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Mr+Dafoe&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css?v=28">
     <link rel="stylesheet" href="assets/css/personal-portfolio.css?v=3">
-    <link rel="stylesheet" href="assets/css/sitemap.css?v=1">
+    <link rel="stylesheet" href="assets/css/sitemap.css?v=2">
 </head>
 <body data-page="sitemap" id="top">
     <!-- ===== Top Bar ===== -->
@@ -83,100 +83,120 @@
     </header>
 
     
-    <main class="site-map container">
-        <div class="map-banner">
-            <p>Mangat Singh</p>
-            <h1>Website Sitemap</h1>
-            <a href="sitemap.xml">View XML sitemap <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-        </div>
-        <div class="map-filters" hidden>
-            <label>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></svg>
-                <input id="map-search" type="search" aria-label="Search pages" placeholder="Search pages, services and articles" autocomplete="off">
-            </label>
-            <div class="map-tabs" role="group" aria-label="Filter by category">
-                <button type="button" aria-pressed="true" data-filter="all">All pages</button>
-                <button type="button" aria-pressed="false" data-filter="main">Main pages</button>
-                <button type="button" aria-pressed="false" data-filter="services">Services</button>
-                <button type="button" aria-pressed="false" data-filter="projects">Case studies</button>
-                <button type="button" aria-pressed="false" data-filter="articles">Articles</button>
-                <button type="button" aria-pressed="false" data-filter="policies">Policies</button>
+    <main class="site-map">
+        <div class="container">
+            <nav class="map-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Sitemap</span></nav>
+            <div class="map-banner">
+                <div class="map-intro">
+                    <h1>Website Sitemap</h1>
+                    <p>Explore Mangat Singh's services, portfolio, articles and useful links.</p>
+                    <div class="map-banner-actions">
+                        <a class="map-xml" href="sitemap.xml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM13 2v7h7M8 15l2 2-2 2m5 0 3-2-3-2"/></svg>View XML sitemap</a>
+                    </div>
+                </div>
+                <div class="map-overview">
+                    <div class="map-total"><strong id="map-total">41</strong><span>Published pages</span></div>
+                    <div class="map-overview-detail"><span>Last updated</span><time id="map-updated" datetime="2026-12-29">29 Dec 2026</time></div>
+                </div>
             </div>
-        </div>
-        <div class="map-info">
-            <p role="status" aria-live="polite" id="map-count">41 pages</p>
-            <span>Dates show the last update</span>
-        </div>
-        <div class="map-empty" hidden>
-            <p>No pages match your search.</p>
-            <button type="button" class="btn btn-primary">Clear search and filters</button>
-        </div>
-        <section class="map-section" data-group="main" aria-labelledby="map-main">
+            <div class="map-layout">
+                <aside class="map-side" aria-label="Page categories" hidden>
+                    <div class="map-tabs" role="group" aria-label="Filter by category">
+                        <h2>Categories</h2>
+                    <button type="button" aria-pressed="true" data-filter="all"><span>All pages</span><span class="map-filter-count">41</span></button>
+                    <button type="button" aria-pressed="false" data-filter="main"><span>Main pages</span><span class="map-filter-count">5</span></button>
+                    <button type="button" aria-pressed="false" data-filter="services"><span>Services</span><span class="map-filter-count">10</span></button>
+                    <button type="button" aria-pressed="false" data-filter="projects"><span>Case studies</span><span class="map-filter-count">6</span></button>
+                    <button type="button" aria-pressed="false" data-filter="articles"><span>Articles</span><span class="map-filter-count">17</span></button>
+                    <button type="button" aria-pressed="false" data-filter="policies"><span>Policies</span><span class="map-filter-count">3</span></button>
+                    </div>
+                    <a class="map-help" href="contact.html"><strong>Need help?</strong><span>Contact Mangat Singh</span></a>
+                </aside>
+                <div class="map-directory">
+                    <div class="map-filters" hidden>
+                        <label>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></svg>
+                            <input id="map-search" type="search" aria-label="Search pages" placeholder="Find a page, service or article" autocomplete="off">
+                        </label>
+                        <button type="button" class="map-clear" hidden>Clear search</button>
+                    </div>
+                    <div class="map-info">
+                        <p role="status" aria-live="polite" id="map-count">41 pages</p>
+                        <span>Last updated</span>
+                    </div>
+                    <div class="map-empty" hidden>
+                        <p>No pages match your search.</p>
+                        <button type="button" class="btn btn-primary">Clear search and filters</button>
+                    </div>
+<section class="map-section" data-group="main" aria-labelledby="map-main">
             <h2 id="map-main">Main pages <span>5</span></h2>
             <ul>
-                <li><a href="/"><span>Home</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="about.html"><span>About Mangat Singh</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="case-studies.html"><span>Portfolio &amp; case studies</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="blog.html"><span>Blog</span><time datetime="2026-12-29">29 Dec 2026</time></a></li>
-                <li><a href="contact.html"><span>Contact Mangat Singh</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+<li><a href="/"><span class="map-link-copy"><span class="map-title">Home</span><span class="map-path">/</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="about.html"><span class="map-link-copy"><span class="map-title">About Mangat Singh</span><span class="map-path">/about.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="case-studies.html"><span class="map-link-copy"><span class="map-title">Portfolio &amp; case studies</span><span class="map-path">/case-studies.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="blog.html"><span class="map-link-copy"><span class="map-title">Blog</span><span class="map-path">/blog.html</span></span><time datetime="2026-12-29">29 Dec 2026</time></a></li>
+                <li><a href="contact.html"><span class="map-link-copy"><span class="map-title">Contact Mangat Singh</span><span class="map-path">/contact.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
             </ul>
         </section>
         <section class="map-section" data-group="services" aria-labelledby="map-services">
             <h2 id="map-services">Services <span>10</span></h2>
             <ul>
-                <li><a href="web-design-development.html"><span>Website Design &amp; Development</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="mobile-app-design.html"><span>Mobile App UI/UX Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="dashboard-design.html"><span>Admin Panel &amp; SaaS Dashboard Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="blockchain-web3-design.html"><span>Blockchain &amp; Crypto Website Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="product-design.html"><span>Digital Product &amp; MVP Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="graphic-design-branding.html"><span>Graphic Design &amp; Branding</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="social-media-marketing.html"><span>Social Media Management &amp; Marketing</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="digital-marketing-seo.html"><span>Digital Marketing &amp; SEO Services</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="ui-ux-design.html"><span>UI/UX Design Services</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="design-strategy.html"><span>UX Audits &amp; Design Strategy</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+<li><a href="web-design-development.html"><span class="map-link-copy"><span class="map-title">Website Design &amp; Development</span><span class="map-path">/web-design-development.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="mobile-app-design.html"><span class="map-link-copy"><span class="map-title">Mobile App UI/UX Design</span><span class="map-path">/mobile-app-design.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="dashboard-design.html"><span class="map-link-copy"><span class="map-title">Admin Panel &amp; SaaS Dashboard Design</span><span class="map-path">/dashboard-design.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="blockchain-web3-design.html"><span class="map-link-copy"><span class="map-title">Blockchain &amp; Crypto Website Design</span><span class="map-path">/blockchain-web3-design.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="product-design.html"><span class="map-link-copy"><span class="map-title">Digital Product &amp; MVP Design</span><span class="map-path">/product-design.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="graphic-design-branding.html"><span class="map-link-copy"><span class="map-title">Graphic Design &amp; Branding</span><span class="map-path">/graphic-design-branding.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="social-media-marketing.html"><span class="map-link-copy"><span class="map-title">Social Media Management &amp; Marketing</span><span class="map-path">/social-media-marketing.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="digital-marketing-seo.html"><span class="map-link-copy"><span class="map-title">Digital Marketing &amp; SEO Services</span><span class="map-path">/digital-marketing-seo.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="ui-ux-design.html"><span class="map-link-copy"><span class="map-title">UI/UX Design Services</span><span class="map-path">/ui-ux-design.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="design-strategy.html"><span class="map-link-copy"><span class="map-title">UX Audits &amp; Design Strategy</span><span class="map-path">/design-strategy.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
             </ul>
         </section>
         <section class="map-section" data-group="projects" aria-labelledby="map-projects">
             <h2 id="map-projects">Case studies <span>6</span></h2>
             <ul>
-                <li><a href="fintech-money-transfer-app-design-case-study.html"><span>International Money Transfer App UI/UX Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="on-demand-home-services-app-design-case-study.html"><span>On-Demand Home Services App UI/UX Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="shopify-ecommerce-website-design-case-study.html"><span>Shaya Shopify E-commerce Website Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="travel-website-redesign-case-study.html"><span>Disney Travel Planning Website Redesign</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="automotive-dealership-website-design-case-study.html"><span>Car Solutions Canada Dealership Website Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="healthcare-landing-page-design-case-study.html"><span>Medical Website Landing Page UI/UX Design</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+<li><a href="fintech-money-transfer-app-design-case-study.html"><span class="map-link-copy"><span class="map-title">International Money Transfer App UI/UX Design</span><span class="map-path">/fintech-money-transfer-app-design-case-study.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="on-demand-home-services-app-design-case-study.html"><span class="map-link-copy"><span class="map-title">On-Demand Home Services App UI/UX Design</span><span class="map-path">/on-demand-home-services-app-design-case-study.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="shopify-ecommerce-website-design-case-study.html"><span class="map-link-copy"><span class="map-title">Shaya Shopify E-commerce Website Design</span><span class="map-path">/shopify-ecommerce-website-design-case-study.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="travel-website-redesign-case-study.html"><span class="map-link-copy"><span class="map-title">Disney Travel Planning Website Redesign</span><span class="map-path">/travel-website-redesign-case-study.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="automotive-dealership-website-design-case-study.html"><span class="map-link-copy"><span class="map-title">Car Solutions Canada Dealership Website Design</span><span class="map-path">/automotive-dealership-website-design-case-study.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="healthcare-landing-page-design-case-study.html"><span class="map-link-copy"><span class="map-title">Medical Website Landing Page UI/UX Design</span><span class="map-path">/healthcare-landing-page-design-case-study.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
             </ul>
         </section>
         <section class="map-section" data-group="articles" aria-labelledby="map-articles">
             <h2 id="map-articles">Articles <span>17</span></h2>
             <ul>
-                <li><a href="instagram-price-replies.html"><span>How to Answer “Price?” on Instagram for Custom Furniture</span><time datetime="2026-12-29">29 Dec 2026</time></a></li>
-                <li><a href="why-your-medical-store-needs-a-website.html"><span>Why Your Medical Store Needs a Website for Walk-In Customers</span><time datetime="2026-12-29">29 Dec 2026</time></a></li>
-                <li><a href="medical-store-website-design-uttar-pradesh.html"><span>Medical Store Website Design in Uttar Pradesh</span><time datetime="2026-12-28">28 Dec 2026</time></a></li>
-                <li><a href="ai-for-small-business-productivity-2027.html"><span>How AI Can Help Small Businesses Increase Productivity in 2027</span><time datetime="2026-12-27">27 Dec 2026</time></a></li>
-                <li><a href="linkedin-marketing-for-b2b-businesses.html"><span>LinkedIn Marketing for B2B Businesses: A Practical 30-Day Company Page Plan</span><time datetime="2026-12-22">22 Dec 2026</time></a></li>
-                <li><a href="digital-marketing-strategies-for-real-estate-businesses.html"><span>Digital Marketing Strategies for Real Estate Businesses: Generate More Property Leads and Site Visits</span><time datetime="2026-12-22">22 Dec 2026</time></a></li>
-                <li><a href="website-social-media-packages-chandigarh-mohali.html"><span>Website &amp; Social Media Management in Chandigarh and Mohali From ₹4,999/Month</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="how-to-get-your-first-sale-online.html"><span>How to Get Your First Sale Online With Instagram and WhatsApp</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="real-estate-website-design-chandigarh-mohali.html"><span>Real Estate Website Design in Chandigarh &amp; Mohali: From Clicks to Site Visits</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="website-traffic-but-no-enquiries.html"><span>Website Traffic but No Enquiries? A Mobile Checklist</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="professional-social-media-management-for-businesses.html"><span>Professional Social Media Management Services for Businesses</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="mobile-app-ui-ux-design-cost-india-2027.html"><span>Mobile App UI/UX Design Cost in India 2027: Complete Pricing Guide</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="website-development-cost-india-2027.html"><span>Website Development Cost in India 2027: Pricing &amp; ROI Guide</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="designing-saas-interfaces-that-scale.html"><span>Designing SaaS Interfaces that Scale: Balancing Aesthetics with High Conversion Rates</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="how-to-choose-mlm-software-company.html"><span>How to Choose an MLM Software Company (2026 Checklist)</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="saas-dashboard-design-mistakes.html"><span>7 SaaS Dashboard Design Mistakes (and How to Fix Them)</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
-                <li><a href="ai-website-builder-vs-designer.html"><span>AI Website Builder vs Hiring a Designer: How to Choose</span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+<li><a href="instagram-price-replies.html"><span class="map-link-copy"><span class="map-title">How to Answer “Price?” on Instagram for Custom Furniture</span><span class="map-path">/instagram-price-replies.html</span></span><time datetime="2026-12-29">29 Dec 2026</time></a></li>
+                <li><a href="why-your-medical-store-needs-a-website.html"><span class="map-link-copy"><span class="map-title">Why Your Medical Store Needs a Website for Walk-In Customers</span><span class="map-path">/why-your-medical-store-needs-a-website.html</span></span><time datetime="2026-12-29">29 Dec 2026</time></a></li>
+                <li><a href="medical-store-website-design-uttar-pradesh.html"><span class="map-link-copy"><span class="map-title">Medical Store Website Design in Uttar Pradesh</span><span class="map-path">/medical-store-website-design-uttar-pradesh.html</span></span><time datetime="2026-12-28">28 Dec 2026</time></a></li>
+                <li><a href="ai-for-small-business-productivity-2027.html"><span class="map-link-copy"><span class="map-title">How AI Can Help Small Businesses Increase Productivity in 2027</span><span class="map-path">/ai-for-small-business-productivity-2027.html</span></span><time datetime="2026-12-27">27 Dec 2026</time></a></li>
+                <li><a href="linkedin-marketing-for-b2b-businesses.html"><span class="map-link-copy"><span class="map-title">LinkedIn Marketing for B2B Businesses: A Practical 30-Day Company Page Plan</span><span class="map-path">/linkedin-marketing-for-b2b-businesses.html</span></span><time datetime="2026-12-22">22 Dec 2026</time></a></li>
+                <li><a href="digital-marketing-strategies-for-real-estate-businesses.html"><span class="map-link-copy"><span class="map-title">Digital Marketing Strategies for Real Estate Businesses: Generate More Property Leads and Site Visits</span><span class="map-path">/digital-marketing-strategies-for-real-estate-businesses.html</span></span><time datetime="2026-12-22">22 Dec 2026</time></a></li>
+                <li><a href="website-social-media-packages-chandigarh-mohali.html"><span class="map-link-copy"><span class="map-title">Website &amp; Social Media Management in Chandigarh and Mohali From ₹4,999/Month</span><span class="map-path">/website-social-media-packages-chandigarh-mohali.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="how-to-get-your-first-sale-online.html"><span class="map-link-copy"><span class="map-title">How to Get Your First Sale Online With Instagram and WhatsApp</span><span class="map-path">/how-to-get-your-first-sale-online.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="real-estate-website-design-chandigarh-mohali.html"><span class="map-link-copy"><span class="map-title">Real Estate Website Design in Chandigarh &amp; Mohali: From Clicks to Site Visits</span><span class="map-path">/real-estate-website-design-chandigarh-mohali.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="website-traffic-but-no-enquiries.html"><span class="map-link-copy"><span class="map-title">Website Traffic but No Enquiries? A Mobile Checklist</span><span class="map-path">/website-traffic-but-no-enquiries.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="professional-social-media-management-for-businesses.html"><span class="map-link-copy"><span class="map-title">Professional Social Media Management Services for Businesses</span><span class="map-path">/professional-social-media-management-for-businesses.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="mobile-app-ui-ux-design-cost-india-2027.html"><span class="map-link-copy"><span class="map-title">Mobile App UI/UX Design Cost in India 2027: Complete Pricing Guide</span><span class="map-path">/mobile-app-ui-ux-design-cost-india-2027.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="website-development-cost-india-2027.html"><span class="map-link-copy"><span class="map-title">Website Development Cost in India 2027: Pricing &amp; ROI Guide</span><span class="map-path">/website-development-cost-india-2027.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="designing-saas-interfaces-that-scale.html"><span class="map-link-copy"><span class="map-title">Designing SaaS Interfaces that Scale: Balancing Aesthetics with High Conversion Rates</span><span class="map-path">/designing-saas-interfaces-that-scale.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="how-to-choose-mlm-software-company.html"><span class="map-link-copy"><span class="map-title">How to Choose an MLM Software Company (2026 Checklist)</span><span class="map-path">/how-to-choose-mlm-software-company.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="saas-dashboard-design-mistakes.html"><span class="map-link-copy"><span class="map-title">7 SaaS Dashboard Design Mistakes (and How to Fix Them)</span><span class="map-path">/saas-dashboard-design-mistakes.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
+                <li><a href="ai-website-builder-vs-designer.html"><span class="map-link-copy"><span class="map-title">AI Website Builder vs Hiring a Designer: How to Choose</span><span class="map-path">/ai-website-builder-vs-designer.html</span></span><time datetime="2026-12-20">20 Dec 2026</time></a></li>
             </ul>
         </section>
         <section class="map-section" data-group="policies" aria-labelledby="map-policies">
             <h2 id="map-policies">Policies <span>3</span></h2>
             <ul>
-                <li><a href="privacy.html"><span>Privacy Policy</span><time datetime="2026-12-19">19 Dec 2026</time></a></li>
-                <li><a href="terms.html"><span>Terms &amp; Conditions</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
-                <li><a href="subscription-payment-policy.html"><span>Subscription &amp; Payment Policy</span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+<li><a href="privacy.html"><span class="map-link-copy"><span class="map-title">Privacy Policy</span><span class="map-path">/privacy.html</span></span><time datetime="2026-12-19">19 Dec 2026</time></a></li>
+                <li><a href="terms.html"><span class="map-link-copy"><span class="map-title">Terms &amp; Conditions</span><span class="map-path">/terms.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
+                <li><a href="subscription-payment-policy.html"><span class="map-link-copy"><span class="map-title">Subscription &amp; Payment Policy</span><span class="map-path">/subscription-payment-policy.html</span></span><time datetime="2026-12-21">21 Dec 2026</time></a></li>
             </ul>
         </section>
+                </div>
+            </div>
+        </div>
     </main>
 
     <footer class="footer">
@@ -259,6 +279,6 @@
     </footer>
 
         <script src="assets/js/script.js?v=28"></script>
-    <script src="assets/js/sitemap.js?v=1"></script>
+    <script src="assets/js/sitemap.js?v=2"></script>
 </body>
 </html>
