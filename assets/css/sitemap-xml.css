@@ -1,0 +1,107 @@
+/* Present the standard sitemap elements directly without browser-side XSLT. */
+@font-face {font-family:Poppins;src:url(../fonts/sitemap/Poppins_400Regular.woff) format("woff");font-display:swap}
+@font-face {font-family:Poppins;font-weight:700;src:url(../fonts/sitemap/Poppins_700Bold.woff) format("woff");font-display:swap}
+urlset {
+  --inset: clamp(17px, 3.4vw, 42px);
+  --gutter: clamp(12px, 4.7vw, 74px);
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  margin:0 auto;
+  padding:38px var(--gutter) 70px;
+  max-width:1110px;
+  color:#252137;
+  background:#f8f8fc;
+  font:400 15px/1.55 Poppins, Arial, sans-serif;
+  counter-reset:pages;
+}
+urlset::before {
+  content:"XML Sitemap";
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  height:200px;
+  padding:57px var(--inset) 0;
+  margin-bottom:26px;
+  background:url(../images/logo-mark.png) var(--inset) 49px / 66px auto no-repeat,
+    url(../images/sitemap/branches.svg) right 3% center / auto 94% no-repeat,
+    linear-gradient(108deg,#fff 15%,#f5f1ff 65%,#ece5ff);
+  border:1px solid #e4dbf8;
+  border-radius:22px;
+  font-size:clamp(32px,4.4vw,54px);
+  font-weight:700;
+  line-height:1.1;
+  letter-spacing:-.05em;
+  color:#211442;
+}
+urlset::after {
+  content:"Mangat Singh   /   " counter(pages) " pages";
+  white-space:pre;
+  position:absolute;
+  left:calc(var(--gutter) + var(--inset) + 83px);
+  top:95px;
+  color:#631fc3;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.075em;
+  text-transform:uppercase;
+}
+url {
+  counter-increment:pages;
+  display:grid;
+  align-items:center;
+  grid-template-columns:42px minmax(0,1fr) 160px;
+  gap:20px;
+  padding:18px var(--inset);
+  background:#fff;
+  border:1px solid #e4dff0;
+  border-top:none;
+}
+url:first-of-type {border-top:1px solid #e4dff0;border-radius:18px 18px 0 0}
+url:last-of-type {border-radius:0 0 18px 18px}
+url:hover {background:#f4f0ff}
+url::before {
+  content:counter(pages,decimal-leading-zero);
+  color:#6734bd;
+  font:700 13px/36px Poppins, Arial, sans-serif;
+  text-align:center;
+  background:#f3eeff;
+  border-radius:10px;
+}
+loc {display:block;overflow-wrap:anywhere;user-select:all;cursor:text}
+lastmod {display:block;text-align:right;white-space:nowrap;color:#58526d;font-size:13px;font-variant-numeric:tabular-nums}
+lastmod::before {content:"Updated  ";color:#675f77;font-size:.92em;white-space:pre}
+priority,changefreq {display:none}
+@media (max-width:860px) {
+  urlset::before {background-size:66px auto,43% auto,cover}
+  url {padding-inline:22px;grid-template-columns:38px minmax(0,1fr) 100px;gap:14px}
+  lastmod::before {display:block}
+}
+@media (max-width:650px), (max-device-width:650px) and (min-width:800px) {
+  urlset {padding-top:18px;padding-bottom:32px;font-size:14px}
+  urlset::before {
+    height:145px;padding-top:41px;margin-bottom:14px;border-radius:16px;
+    background-position:var(--inset) 27px,right 1% bottom 12px,center;
+    background-size:52px auto,34% auto,cover;
+    font-size:clamp(25px,6.8vw,34px);
+  }
+  urlset::after {top:51px;left:calc(var(--gutter) + var(--inset) + 63px);font-size:11px}
+  url {grid-template-columns:31px minmax(0,1fr);align-items:start;gap:6px 12px;padding:16px 14px}
+  url::before {grid-row:span 2;font-size:12px;line-height:31px}
+  lastmod {grid-column:2;text-align:left;font-size:12px}
+  lastmod::before {display:inline}
+}
+@media (max-width:400px) {
+  urlset::before {background-size:52px auto,0 0,cover;height:134px}
+}
+/* XML documents can use a desktop viewport on phones. */
+@media (max-device-width:650px) and (min-width:800px) {
+  urlset {zoom:2.45;--gutter:16px;--inset:18px}
+  urlset::before {font-size:28px;background-size:52px auto,31% auto,cover}
+}
+@media print {
+  urlset {padding:0;font-size:11pt}
+  urlset::before {height:auto;padding:8mm 0;font-size:24pt;background:none}
+  urlset::after {top:12mm;left:auto;right:5mm}
+  url {break-inside:avoid;padding:7px 12px}
+}

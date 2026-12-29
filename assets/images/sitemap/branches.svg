@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 214" width="438" height="214" fill="none">
+<defs>
+ <linearGradient id="p" x2=".9" y2="1"><stop stop-color="#915aff"/><stop offset="1" stop-color="#5720bd"/></linearGradient>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#794dcd" opacity=".24"/></pattern>
+ <radialGradient id="fade"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <mask id="edge"><rect width="438" height="214" fill="url(#fade)"/></mask>
+ <filter id="s" x="-50%" y="-50%" width="200%" height="230%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#4924af" flood-opacity=".14"/></filter>
+ <g id="card" filter="url(#s)">
+  <rect width="76" height="56" rx="12" fill="#fff" stroke="#d9ccf5"/>
+  <path d="M0 15h76" stroke="#e7dff6"/>
+  <path d="M11 8h.1m6 0h.1m6 0h.1" stroke="#bda2ef" stroke-width="3" stroke-linecap="round"/>
+  <path d="M39 27h24m-24 7h16m-16 7h21" stroke="#d8c9f2" stroke-width="3.5" stroke-linecap="round"/>
+ </g>
+ <path id="star" d="M0-9Q0 0 9 0 0 0 0 9 0 0-9 0 0 0 0-9Z"/>
+</defs>
+<rect width="438" height="214" fill="url(#dots)" mask="url(#edge)"/>
+<path d="M219 72v38h-101q-12 0-12 12v20m113-32h101q12 0 12 12v20m-113-32v32" stroke="#ac85f4" stroke-width="2.3"/>
+<circle cx="219" cy="110" r="5" fill="#8251e5" stroke="white" stroke-width="2"/>
+<rect filter="url(#s)" x="189" y="18" width="60" height="60" rx="17" fill="url(#p)"/>
+<path d="m204 47 15-13 15 13m-26-2v15h8v-9h6v9h8V45" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#card" x="68" y="136"/><use href="#card" x="181" y="136"/><use href="#card" x="294" y="136"/>
+<g fill="#7f43ed"><rect x="79" y="161" width="8" height="8" rx="2"/><rect x="90" y="161" width="8" height="8" rx="2"/><rect x="79" y="172" width="8" height="8" rx="2"/><rect x="90" y="172" width="8" height="8" rx="2"/></g>
+<g stroke="#078079" stroke-width="2" stroke-linejoin="round"><rect x="192" y="163" width="19" height="15" rx="3"/><path d="m193 175 5-5 4 3 3-2 5 5"/><circle cx="206" cy="167" r="1"/></g>
+<path d="M308 160h11l5 5v15h-16Zm11 0v5h5m-12 5h8m-8 5h6" stroke="#bc6013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#star" x="125" y="63" fill="#9a77f2"/><use href="#star" x="357" y="89" fill="#7644d7"/>
+<circle cx="283" cy="41" r="4" fill="#a78bfa"/><circle cx="57" cy="112" r="3" fill="#35bbaf"/>
+</svg>
