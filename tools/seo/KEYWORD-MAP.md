@@ -28,6 +28,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 
 | ai-for-small-business-productivity-2027.html | AI for small businesses | AI productivity, business workflows, customer support, marketing, dashboards and 30-day adoption plan |
 | medical-store-website-design-uttar-pradesh.html | Medical store website design in Uttar Pradesh | Pharmacy website requirements, weekly stock updates, QR access and branch pages |
+| why-your-medical-store-needs-a-website.html | Medical store website for walk-in customers | Branch directions, pharmacy marketing, social media posts and monthly vs one-time website costs |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
