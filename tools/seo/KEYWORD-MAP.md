@@ -30,6 +30,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | medical-store-website-design-uttar-pradesh.html | Medical store website design in Uttar Pradesh | Pharmacy website requirements, weekly stock updates, QR access and branch pages |
 | why-your-medical-store-needs-a-website.html | Medical store website for walk-in customers | Branch directions, pharmacy marketing, social media posts and monthly vs one-time website costs |
 | instagram-price-replies.html | Instagram marketing for furniture stores | Replies to custom furniture price questions, quote examples and a four-week showroom post plan |
+| business-move-social-media.html | How to announce a business move on social media | Facebook and Instagram relocation captions, existing orders, moving-week calendar and replies |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
@@ -38,4 +39,3 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 - Use descriptive image alt text and intrinsic dimensions, optimized image formats, and a consistent author profile link. Do not fabricate testimonials, client outcomes or search volume.
 - Run `python3 tools/seo/audit.py` from the repository before publishing. It is a source-level test, not a substitute for live performance, indexing, or accessibility audits.
 - Track clicks, impressions, queries, indexed pages and enquiries from Search Console or other authorized measurement sources. Measure real Core Web Vitals with available field data rather than estimating a score.
-
