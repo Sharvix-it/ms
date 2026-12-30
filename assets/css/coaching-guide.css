@@ -1,0 +1,50 @@
+body[data-slug="digital-marketing-for-coaching-institutes-2027"] .b-post-head {background:linear-gradient(175deg,#f7fcfa,#e8f4ee)}
+body[data-slug="digital-marketing-for-coaching-institutes-2027"] .b-post-head .b-cat {background:#d7eee5;color:#145c4b}
+body[data-slug="digital-marketing-for-coaching-institutes-2027"] .b-post-head .b-cat:hover {background:#b8e1cf;color:#124838}
+body[data-slug="digital-marketing-for-coaching-institutes-2027"] .b-toc a.active {color:#116b5a;border-color:#16816a}
+.coaching-guide {--teal:#126855;--dark-teal:#133e36;--mint:#eff8f3;--line:#d6e4dc;color:#343c38}
+.b-prose .coaching-guide > *+* {margin-top:1.1em}
+.b-prose .coaching-guide > h2 {margin-top:1.9em}
+.coaching-guide a {color:var(--teal);text-decoration-color:#21937b}
+.coaching-guide .answer {background:var(--mint);border:1px solid #d6e9df;border-left:4px solid #16816a;padding:clamp(20px,3vw,28px);border-radius:12px}
+.coaching-guide .answer strong {display:block;color:#164e42;font-size:1.18em;line-height:1.45;margin-bottom:.65em}
+.coaching-guide blockquote {background:#eef7f3;border-left:4px solid #16816a;color:#204f43;font-style:normal}
+.coaching-guide .table-wrap {max-width:100%;overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+.coaching-guide table {border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;text-align:left}
+.coaching-guide table caption {background:#f5faf7;text-align:left;padding:14px 16px;font-size:15px;font-weight:600;color:#20483e}
+.coaching-guide table :is(th,td) {padding:13px 14px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word;text-align:left}
+.coaching-guide table thead {background:#155e50;color:#fff}
+.coaching-guide tbody tr:nth-child(even) {background:#f7faf8}
+.coaching-guide tbody tr:last-child :is(th,td) {border-bottom:0}
+.coaching-guide table tbody th {font-weight:600;color:#1d483d}
+.coaching-guide .small {font-size:14px;color:#50635a}
+.coaching-guide .plan-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.coaching-guide .plan {display:flex;flex-direction:column;border:1px solid #cfdfd6;border-radius:14px;background:#fafeFC;padding:clamp(12px,1.5vw,20px);min-width:0}
+.coaching-guide .plan h3 {margin:0 0 10px;color:#17634e;font-size:16px}
+.coaching-guide .plan-price {font-size:12px;line-height:1.45}
+.coaching-guide .plan-price strong {font-size:clamp(19px,1.8vw,25px);font-weight:700;letter-spacing:-.04em}
+.coaching-guide .annual {font-size:12px;line-height:1.5;color:#53665d;margin-top:5px}
+.coaching-guide .plan ul {margin:16px 0 12px;padding:12px 0 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6}
+.coaching-guide .plan li {padding-left:17px;margin:.45em 0}
+.coaching-guide .plan li::before {left:0;background:#16816a;width:6px;height:6px}
+.coaching-guide .plan-fit {font-size:13px;line-height:1.6;color:#52675b;margin-bottom:14px}
+.coaching-guide .plan-link {font-size:13px;font-weight:600;display:inline-block;margin-top:auto;padding:10px 0;line-height:1.5}
+.coaching-guide .pricing-terms {font-size:13px;line-height:1.7;color:#506359}
+.coaching-guide .final-cta {background:linear-gradient(120deg,#16473d,#146451);color:#f0fff7;border-radius:17px;padding:clamp(22px,3vw,36px);margin:2em 0 .5em}
+.coaching-guide .final-cta h2 {color:#fff;margin:0 0 .65em}
+.coaching-guide .final-cta p {color:#f0fff7}
+.coaching-guide .cta-button {display:inline-flex;justify-content:center;align-items:center;background:white;color:#155d51;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;line-height:1.5;min-height:44px;padding:13px 18px;margin-top:18px;text-align:center}
+.coaching-guide .cta-button:hover {background:#e3f4ec}
+.coaching-guide a:focus-visible {outline:3px solid #126855;outline-offset:4px}
+.coaching-guide .final-cta a:focus-visible {outline-color:#fff}
+@media(max-width:1120px) and (min-width:961px) {.coaching-guide .plan-grid{grid-template-columns:1fr}}
+@media(max-width:720px) {.coaching-guide .plan-grid{grid-template-columns:1fr}.coaching-guide .plan{padding:20px}.coaching-guide .plan-price strong{font-size:25px}.coaching-guide .plan-fit{margin-bottom:0}}
+@media(max-width:580px){
+ .coaching-guide table,.coaching-guide table caption,.coaching-guide tbody,.coaching-guide tr,.coaching-guide th,.coaching-guide td {display:block;width:100%}
+ .coaching-guide thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .coaching-guide tbody tr {padding:12px 14px;border-top:1px solid var(--line)}
+ .coaching-guide tbody :is(th,td) {padding:5px 0;border:0}
+ .coaching-guide tbody :is(th,td)::before {content:attr(data-label);display:block;font-weight:600;font-size:12px;color:#175a49}
+ .coaching-guide tbody td:first-child {font-weight:600}
+ .coaching-guide .cta-button {width:100%}
+}

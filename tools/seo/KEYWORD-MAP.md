@@ -31,6 +31,7 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | why-your-medical-store-needs-a-website.html | Medical store website for walk-in customers | Branch directions, pharmacy marketing, social media posts and monthly vs one-time website costs |
 | instagram-price-replies.html | Instagram marketing for furniture stores | Replies to custom furniture price questions, quote examples and a four-week showroom post plan |
 | business-move-social-media.html | How to announce a business move on social media | Facebook and Instagram relocation captions, existing orders, moving-week calendar and replies |
+| digital-marketing-for-coaching-institutes-2027.html | Digital marketing for coaching institutes in 2027 | course page design, local SEO, admission content calendar, qualification and marketing packages |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
