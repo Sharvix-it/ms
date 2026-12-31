@@ -27,7 +27,7 @@
 .b-prose .pharmacy-brief .actions a.alt {
     background: #fff;
     color: var(--primary-dark);
-    border-color: #c7b4df;
+    border-color: #a8d0f1;
 }
 .b-prose .pharmacy-links a:hover,
 .b-prose .pharmacy-check .actions > :hover,
@@ -36,12 +36,12 @@
     color: #fff;
 }
 .b-prose :is(.pharmacy-links,.pharmacy-check,.pharmacy-brief) :focus-visible {
-    outline: 3px solid #0e827d;
+    outline: 3px solid #164166;
     outline-offset: 4px;
 }
 .b-prose :is(.pharmacy-check,.pharmacy-brief) {
     background: var(--bg-soft);
-    border: 1px solid #dfd6ee;
+    border: 1px solid #d5e7f6;
     border-radius: 18px;
     padding: clamp(16px,3vw,30px);
     font-size: 1rem;
@@ -55,7 +55,7 @@
     gap: 12px;
     padding-block: 14px;
     align-items: flex-start;
-    border-top: 1px solid #e7e2ef;
+    border-top: 1px solid #dfecf8;
     cursor: pointer;
 }
 .pharmacy-check input {
@@ -66,7 +66,7 @@
     margin-top: 3px;
     cursor: pointer;
 }
-.pharmacy-check .note, .pharmacy-brief .note { font-size: .875rem; color: #504c64; }
+.pharmacy-check .note, .pharmacy-brief .note { font-size: .875rem; color: #384d64; }
 .pharmacy-check .note { margin: .45em 0 1.2em; }
 .pharmacy-brief .note { margin-top: 1.2em; }
 .pharmacy-download { font-size: .95em; }
@@ -77,7 +77,7 @@
     color: var(--dark);
     width: 100%;
     min-width: 0;
-    border: 1px solid #c8bddb;
+    border: 1px solid #add3f2;
     border-radius: 8px;
     background: #fff;
     margin: .38em 0 1em;

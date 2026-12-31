@@ -29,8 +29,8 @@
 
     /* cover: real image if given, otherwise an automatic gradient cover */
     const PALETTES = [
-        ['#5b21b6', '#8b5cf6'], ['#4338ca', '#a855f7'], ['#6d28d9', '#c026d3'],
-        ['#7c3aed', '#ec4899'], ['#312e81', '#7c3aed'], ['#581c87', '#a78bfa']
+        ['#102a43','#2573b8'], ['#18558c','#2573b8'], ['#102a43','#356b9a'],
+        ['#102a43','#b95316'], ['#1c639f','#102a43'], ['#102a43','#3e7bb0']
     ];
     const hash = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
     const coverDimensions = {"assets/images/blog/saas-dashboard-design-mistakes-og.jpg":[1200,675],"assets/images/blog/how-to-choose-mlm-software-company.jpg":[1671,941],"assets/images/blog/saas-dashboard-design-mistakes.jpg":[1672,941],"assets/images/blog/ai-website-builder-vs-designer.jpg":[1672,941],"assets/images/blog/professional-social-media-management-for-businesses.jpg":[1599,900],"assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.png":[1672,941],"assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.webp":[1672,941],"assets/images/blog/website-development-cost-india-2027.svg":[896,504]};

@@ -8,7 +8,7 @@ urlset {
   box-sizing:border-box;
   display:flex;flex-direction:column;
   position:relative;margin:0 auto;padding:32px var(--gutter) 64px;max-width:1310px;
-  color:#2c203e;background:#fff;font:400 14px/1.6 Poppins,Arial,sans-serif;
+  color:#0f273f;background:#fff;font:400 14px/1.6 Poppins,Arial,sans-serif;
   counter-reset:pages;
 }
 urlset::before {
@@ -17,32 +17,32 @@ urlset::before {
   display:flex;align-items:center;height:var(--hero-height);flex-shrink:0;
   padding:20px var(--inset) 0;margin-bottom:26px;border-radius:22px;
   color:#fff;
-  background:radial-gradient(ellipse at 100% 12%,#7131cf 0%,transparent 56%),
-    linear-gradient(118deg,#25143f,#38206b 78%,#4d2495);
+  background:radial-gradient(ellipse at 100% 12%,#226aac 0%,transparent 56%),
+    linear-gradient(118deg,#0d233a,#153e62 78%,#1b5384);
   font-size:clamp(37px,4.8vw,60px);font-weight:700;line-height:1.12;letter-spacing:-.04em;
 }
 urlset::after {
   content:"MANGAT SINGH  /  " counter(pages) " PUBLISHED URLS";
-  color:#e6d8ff;font-size:12px;font-weight:700;letter-spacing:.09em;
+  color:#e2eff9;font-size:12px;font-weight:700;letter-spacing:.09em;
   position:absolute;left:calc(var(--gutter) + var(--inset));top:85px;
 }
 url {
   counter-increment:pages;box-sizing:border-box;
   display:grid;align-items:center;grid-template-columns:42px minmax(0,1fr) minmax(124px,auto);
-  gap:18px;min-height:77px;padding:16px 27px;border:1px solid #e8e3ef;border-top:0;background:#fff;
+  gap:18px;min-height:77px;padding:16px 27px;border:1px solid #dfedf8;border-top:0;background:#fff;
 }
-url:first-of-type{border-top:1px solid #e8e3ef;border-radius:16px 16px 0 0}
+url:first-of-type{border-top:1px solid #dfedf8;border-radius:16px 16px 0 0}
 url:last-of-type{border-radius:0 0 16px 16px}
-url:nth-of-type(even){background:#fcfbfe}
-url:hover{background:#f6f0ff}
+url:nth-of-type(even){background:#fbfdfe}
+url:hover{background:#f2f8fd}
 url::before{
   content:counter(pages,decimal-leading-zero);
-  color:#6522c0;background:#f0e9ff;border-radius:8px;
+  color:#1f619e;background:#edf5fc;border-radius:8px;
   font:700 12px/36px Poppins,Arial,sans-serif;text-align:center;
 }
-loc{font-weight:400;color:#37205d;display:block;overflow-wrap:anywhere;user-select:all;cursor:text}
-lastmod{display:block;text-align:right;color:#37294e;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
-lastmod::before{display:block;content:"Last updated";font-size:11px;color:#857992;margin-bottom:2px}
+loc{font-weight:400;color:#133656;display:block;overflow-wrap:anywhere;user-select:all;cursor:text}
+lastmod{display:block;text-align:right;color:#123351;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+lastmod::before{display:block;content:"Last updated";font-size:11px;color:#647589;margin-bottom:2px}
 priority,changefreq{display:none}
 @media(max-width:850px){
   url{grid-template-columns:36px minmax(0,1fr) minmax(95px,auto);padding:16px 19px;gap:12px}
@@ -63,7 +63,7 @@ priority,changefreq{display:none}
 }
 @media print{
   urlset{padding:0;font-size:10pt}
-  urlset::before{height:auto;padding:8mm 0 2mm;background:none;color:#25143f;font-size:24pt}
-  urlset::after{position:static;color:#25143f;margin:0 0 5mm}
+  urlset::before{height:auto;padding:8mm 0 2mm;background:none;color:#0d233a;font-size:24pt}
+  urlset::after{position:static;color:#0d233a;margin:0 0 5mm}
   url{break-inside:avoid;min-height:0;padding:7px 12px}
 }

@@ -3,11 +3,11 @@
 .furniture-guide .caption, .furniture-guide .quote, .furniture-guide .weeks > div {
     padding:clamp(17px,3vw,26px);
     border-radius:16px;
-    border:1px solid #d4e4d9;
-    background:#f4faf6;
+    border:1px solid #cbe2f6;
+    background:#f2f8fd;
 }
 .furniture-guide .caption span, .furniture-guide .weeks span {
-    color:#216044;
+    color:#143959;
     font-size:13px;
     font-weight:700;
     text-transform:uppercase;
@@ -15,25 +15,25 @@
 }
 .furniture-guide .caption p, .furniture-guide .examples p {margin-top:.5em}
 .furniture-guide .examples h3 {margin-top:1.3em;line-height:1.4}
-.furniture-guide .examples p {padding-left:18px;border-left:3px solid #c5a6f4}
-.furniture-guide .quote {background:#faf8ff;border-color:#e8defa}
+.furniture-guide .examples p {padding-left:18px;border-left:3px solid #b0d4f2}
+.furniture-guide .quote {background:#f6fafd;border-color:#e3eff9}
 .furniture-guide table {width:100%;border-collapse:collapse;text-align:left;font-size:.94em;line-height:1.55}
-.furniture-guide caption {padding-bottom:12px;text-align:left;font-size:1.12em;color:#281740;font-weight:700}
-.furniture-guide :is(td,th) {padding:12px 0;border-bottom:1px solid #e4d6fa}
+.furniture-guide caption {padding-bottom:12px;text-align:left;font-size:1.12em;color:#0d243c;font-weight:700}
+.furniture-guide :is(td,th) {padding:12px 0;border-bottom:1px solid #deecf8}
 .furniture-guide :is(td,th):last-child {text-align:right;padding-left:9px;white-space:nowrap}
-.furniture-guide tfoot {font-weight:700;color:#562499}
+.furniture-guide tfoot {font-weight:700;color:#1c5486}
 .furniture-guide .quote p {margin-top:12px;font-size:.88em;line-height:1.65}
 .furniture-guide .weeks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .furniture-guide .weeks h3 {margin:3px 0 7px}
 .furniture-guide .weeks p {font-size:.94em;line-height:1.7}
-.furniture-guide .furniture-cta {margin-top:2em;background:#251242;color:white;padding:clamp(20px,4vw,36px);border-radius:20px}
+.furniture-guide .furniture-cta {margin-top:2em;background:#0d233b;color:white;padding:clamp(20px,4vw,36px);border-radius:20px}
 .furniture-guide .furniture-cta h2 {color:white;margin:0 0 14px}
-.furniture-guide .furniture-cta p {color:#f1ebff}
+.furniture-guide .furniture-cta p {color:#eef6fc}
 .furniture-guide .furniture-cta a {
-    display:inline-block;background:white;color:#5820a9;border-radius:30px;
+    display:inline-block;background:white;color:#1d588e;border-radius:30px;
     margin-top:20px;padding:12px 20px;font-weight:700;font-size:15px;line-height:1.5;text-decoration:none;
 }
-.furniture-guide .furniture-cta a:hover {background:#e9ddfe}
+.furniture-guide .furniture-cta a:hover {background:#e5f0fa}
 .furniture-guide .furniture-cta a:focus-visible {outline:3px solid white;outline-offset:4px}
 @media(max-width:620px) {
     .furniture-guide .weeks {grid-template-columns:1fr}

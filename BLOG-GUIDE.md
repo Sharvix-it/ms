@@ -12,7 +12,7 @@ Saare blogs ek hi file mein hain: `assets/js/blog-data.js`
    - `title`, `excerpt` (card par 1–2 line), `metaDescription` (Google ke liye)
    - `category`, `tags`, `keywords`
    - `date` – `"YYYY-MM-DD"` format. Sabse nayi date wala blog sabse upar "Latest" mein aata hai.
-   - `cover` – image ho to `"assets/images/blog/naam.jpg"`, nahi to `""` (purple cover apne aap banega)
+   - `cover` – image ho to `"assets/images/blog/naam.jpg"`, nahi to `""` (corporate blue cover apne aap banega)
    - `content` – article HTML mein, do backticks `` ` `` ke beech.
      Har `<h2>` apne aap "On this page" menu mein aa jaata hai.
 5. Save karo. Blog list aur detail page apne aap update ho jaate hain.

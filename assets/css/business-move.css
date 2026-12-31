@@ -1,23 +1,23 @@
 body[data-slug="business-move-social-media"] .b-post-head {
-    background:linear-gradient(180deg,#fffdf8,#ffefce);
+    background:linear-gradient(180deg,#f9fcfe,#dcebf7);
 }
-body[data-slug="business-move-social-media"] .b-post-head .b-cat {background:#ffe7a4;color:#694006}
-body[data-slug="business-move-social-media"] .b-post-head .b-cat:hover {background:#f8c445;color:#252525}
-body[data-slug="business-move-social-media"] .b-toc a.active {border-color:#9c660e;color:#754407}
+body[data-slug="business-move-social-media"] .b-post-head .b-cat {background:#bad9f4;color:#683213}
+body[data-slug="business-move-social-media"] .b-post-head .b-cat:hover {background:#d8712c;color:#252525}
+body[data-slug="business-move-social-media"] .b-toc a.active {border-color:#883c0e;color:#6f3412}
 body[data-slug="business-move-social-media"] .b-post-cover .b-cover {aspect-ratio:16/9}
-.move-guide {--amber:#ffc332;--pale:#fff7df;--coal:#202224;color:#303237}
+.move-guide {--amber:#cd6521;--pale:#e7f1fa;--coal:#202224;color:#303237}
 .move-guide section+section {margin-top:2.6em}
 .move-guide section > h2 {margin:0 0 .7em;color:var(--coal)}
 .move-guide h3 {margin:1.35em 0 .5em;color:var(--coal)}
 .move-guide p+p {margin-top:1em}
-.move-guide a:not(.action) {color:#754407;text-decoration-color:#b27413}
+.move-guide a:not(.action) {color:#6f3412;text-decoration-color:#96410c}
 .move-guide blockquote {background:none;margin:1em 0;border:0;border-left:4px solid var(--amber);border-radius:0;padding:.1em 0 .1em 1.2em;font-style:normal;color:inherit}
 .move-guide .quote {padding:1em 1.2em;background:var(--pale);font-size:clamp(20px,2vw,25px);font-weight:700;line-height:1.5;color:var(--coal)}
-.move-guide .template {margin:1em 0;background:#fff9e9;border:1px solid #ebd7a1;border-radius:14px;padding:clamp(18px,3vw,28px)}
+.move-guide .template {margin:1em 0;background:#edf5fc;border:1px solid #a0cbf0;border-radius:14px;padding:clamp(18px,3vw,28px)}
 .move-guide .copyrow:not([hidden]) {display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:18px}
 .move-guide .copyrow button {display:inline-flex;align-items:center;gap:10px;background:var(--coal);color:#fff;border-radius:8px;min-height:44px;padding:11px 20px;font-weight:600;font-size:14px}
 .move-guide .copyrow svg,.move-guide .action svg {width:18px;height:18px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2}
-.move-guide #copied {font-size:13px;color:#554b39}
+.move-guide #copied {font-size:13px;color:#164064}
 .move-guide table {width:100%;border-spacing:0;table-layout:fixed;margin:1.5em 0;font-size:15px;line-height:1.55}
 .move-guide caption {text-align:left;font-weight:700;padding-bottom:12px}
 .move-guide th,.move-guide td {text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #dededb;overflow-wrap:break-word}
@@ -26,19 +26,19 @@ body[data-slug="business-move-social-media"] .b-post-cover .b-cover {aspect-rati
 .move-guide thead th:last-child {width:40%}
 .move-guide thead th:first-child {border-radius:10px 0 0 0}
 .move-guide thead th:last-child {border-radius:0 10px 0 0}
-.move-guide tbody tr:nth-child(even) {background:#fbf9f4}
+.move-guide tbody tr:nth-child(even) {background:#f2f8fd}
 .move-guide .enquire {background:#242526;border-radius:16px;padding:clamp(22px,4vw,38px);color:#f7f7f7}
 .move-guide .enquire h2 {color:#fff}
 .move-guide .action {display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;background:var(--amber);color:#202224;border-radius:8px;text-decoration:none;font-size:16px;font-weight:700;padding:13px 22px;margin-top:18px;line-height:1.4;text-align:center}
-.move-guide .action:hover {background:#ffe196}
-.move-guide :is(button,a):focus-visible {outline:3px solid #9b6406;outline-offset:4px}
-.move-guide .enquire a:focus-visible {outline-color:#ffc332}
+.move-guide .action:hover {background:#aad1f1}
+.move-guide :is(button,a):focus-visible {outline:3px solid #833a0f;outline-offset:4px}
+.move-guide .enquire a:focus-visible {outline-color:#cd6521}
 @media(max-width:650px) {
     .move-guide table,.move-guide caption,.move-guide tbody,.move-guide tr,.move-guide th,.move-guide td {display:block;width:100%}
     .move-guide thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
     .move-guide tbody tr {padding:12px;border-top:1px solid #dededb}
-    .move-guide tbody th:first-child {width:100%;font-size:16px;color:#754407}
+    .move-guide tbody th:first-child {width:100%;font-size:16px;color:#6f3412}
     .move-guide tbody th,.move-guide tbody td {padding:4px;border:0}
-    .move-guide tbody td:last-child::before {content:"Before posting";display:block;font-weight:600;color:#555047;font-size:13px}
+    .move-guide tbody td:last-child::before {content:"Before posting";display:block;font-weight:600;color:#184770;font-size:13px}
     .move-guide .action {width:100%;font-size:14px;padding-inline:10px}
 }

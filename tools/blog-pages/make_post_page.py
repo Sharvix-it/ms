@@ -201,7 +201,7 @@ def cover_card(post, featured=False):
             w,h = int(post.get("coverWidth") or 896),int(post.get("coverHeight") or 504)
         loading = 'fetchpriority="high"' if featured else 'loading="lazy"'
         return f'<div class="b-cover"><img src="{esc(cover)}" alt="{esc(post.get("coverAlt") or post["title"])}" width="{w}" height="{h}" {loading} decoding="async"></div>'
-    return f'<div class="b-cover b-cover-auto" style="--c1:#5b21b6;--c2:#8b5cf6"><span class="b-cover-cat">{esc(post.get("category"))}</span><span class="b-cover-title">{esc(post["title"])}</span><span class="b-cover-mark" aria-hidden="true">MS</span></div>'
+    return f'<div class="b-cover b-cover-auto" style="--c1:#102a43;--c2:#2573b8"><span class="b-cover-cat">{esc(post.get("category"))}</span><span class="b-cover-title">{esc(post["title"])}</span><span class="b-cover-mark" aria-hidden="true">MS</span></div>'
 
 
 def refresh_blog_index():
