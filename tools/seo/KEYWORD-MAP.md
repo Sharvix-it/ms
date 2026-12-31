@@ -35,6 +35,8 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | interior-designer-website-chandigarh-mohali.html | website design for interior designers in Chandigarh and Mohali | interior designer website design Chandigarh, interior design portfolio website Mohali, interior design social media marketing, modular kitchen website design, website packages for interior designers |
 | salon-website-design-chandigarh-mohali.html | salon website design in Chandigarh and Mohali | salon website design Chandigarh, beauty salon website Mohali, salon appointment enquiry website, social media marketing for salons, salon website monthly package |
 
+| happy-new-year-2027-tricity-business-growth.html | 2027 digital marketing plan for Tri-City businesses | January local business marketing checklist, Chandigarh Mohali Panchkula digital growth, website and social media planning |
+
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
 - Add new static blog pages to the blog index, blog data and sitemap; retain static links when enhancing with JavaScript.
