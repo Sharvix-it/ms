@@ -1,0 +1,109 @@
+body[data-slug="interior-designer-website-chandigarh-mohali"] .b-post-head {background:linear-gradient(175deg,#fcf3ef,#f0d5ca)}
+body[data-slug="interior-designer-website-chandigarh-mohali"] .b-post-head .b-cat {background:#faede6;color:#9d432e}
+body[data-slug="interior-designer-website-chandigarh-mohali"] .b-post-head .b-cat:hover {background:#f0d5ca;color:#26374b}
+body[data-slug="interior-designer-website-chandigarh-mohali"] .b-toc a.active {color:#9d432e;border-color:#9d432e}
+.interior-guide {--teal:#9d432e;--dark-teal:#26374b;--mint:#faede6;--line:#dbc2b7;color:#343c38}
+.b-prose .interior-guide > *+* {margin-top:1.1em}
+.b-prose .interior-guide > h2 {margin-top:1.9em}
+.interior-guide a {color:var(--teal);text-decoration-color:#b55a40}
+.interior-guide .answer {background:var(--mint);border:1px solid #dbc2b7;border-left:4px solid #9d432e;padding:clamp(20px,3vw,28px);border-radius:12px}
+.interior-guide .answer strong {display:block;color:#26374b;font-size:1.18em;line-height:1.45;margin-bottom:.65em}
+.interior-guide blockquote {background:#fcf3ef;border-left:4px solid #9d432e;color:#26374b;font-style:normal}
+.interior-guide .table-wrap {max-width:100%;overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+.interior-guide table {border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;text-align:left}
+.interior-guide table caption {background:#fcf3ef;text-align:left;padding:14px 16px;font-size:15px;font-weight:600;color:#26374b}
+.interior-guide table :is(th,td) {padding:13px 14px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word;text-align:left}
+.interior-guide table thead {background:#26374b;color:#fff}
+.interior-guide tbody tr:nth-child(even) {background:#fcf3ef}
+.interior-guide tbody tr:last-child :is(th,td) {border-bottom:0}
+.interior-guide table tbody th {font-weight:600;color:#26374b}
+.interior-guide .small {font-size:14px;color:#57463e}
+.interior-guide .plan-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.interior-guide .plan {display:flex;flex-direction:column;border:1px solid #dbc2b7;border-radius:14px;background:#fffaf6;padding:clamp(12px,1.5vw,20px);min-width:0}
+.interior-guide .plan h3 {margin:0 0 10px;color:#9d432e;font-size:16px}
+.interior-guide .plan-price {font-size:12px;line-height:1.45}
+.interior-guide .plan-price strong {font-size:clamp(19px,1.8vw,25px);font-weight:700;letter-spacing:-.04em}
+.interior-guide .annual {font-size:12px;line-height:1.5;color:#57463e;margin-top:5px}
+.interior-guide .plan ul {margin:16px 0 12px;padding:12px 0 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6}
+.interior-guide .plan li {padding-left:17px;margin:.45em 0}
+.interior-guide .plan li::before {left:0;background:#9d432e;width:6px;height:6px}
+.interior-guide .plan-fit {font-size:13px;line-height:1.6;color:#57463e;margin-bottom:14px}
+.interior-guide .plan-link {font-size:13px;font-weight:600;display:inline-block;margin-top:auto;padding:10px 0;line-height:1.5}
+.interior-guide .pricing-terms {font-size:13px;line-height:1.7;color:#57463e}
+.interior-guide .final-cta {background:linear-gradient(120deg,#26374b,#9d432e);color:#fff9f6;border-radius:17px;padding:clamp(22px,3vw,36px);margin:2em 0 .5em}
+.interior-guide .final-cta h2 {color:#fff;margin:0 0 .65em}
+.interior-guide .final-cta p {color:#fff9f6}
+.interior-guide .cta-button {display:inline-flex;justify-content:center;align-items:center;background:white;color:#9d432e;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;line-height:1.5;min-height:44px;padding:13px 18px;margin-top:18px;text-align:center}
+.interior-guide .cta-button:hover {background:#f0d5ca}
+.interior-guide a:focus-visible {outline:3px solid #9d432e;outline-offset:4px}
+.interior-guide .final-cta a:focus-visible {outline-color:#fff}
+@media(max-width:1120px) and (min-width:961px) {.interior-guide .plan-grid{grid-template-columns:1fr}}
+@media(max-width:720px) {.interior-guide .plan-grid{grid-template-columns:1fr}.interior-guide .plan{padding:20px}.interior-guide .plan-price strong{font-size:25px}.interior-guide .plan-fit{margin-bottom:0}}
+@media(max-width:580px){
+ .interior-guide table,.interior-guide table caption,.interior-guide tbody,.interior-guide tr,.interior-guide th,.interior-guide td {display:block;width:100%}
+ .interior-guide thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .interior-guide tbody tr {padding:12px 14px;border-top:1px solid var(--line)}
+ .interior-guide tbody :is(th,td) {padding:5px 0;border:0}
+ .interior-guide tbody :is(th,td)::before {content:attr(data-label);display:block;font-weight:600;font-size:12px;color:#9d432e}
+ .interior-guide tbody td:first-child {font-weight:600}
+ .interior-guide .cta-button {width:100%}
+}
+
+.interior-guide ul li::before{background:#9d432e}
+.interior-guide .plan-price strong{white-space:nowrap}
+.interior-guide .final-cta .cta-button{color:#9d432e}
+
+body[data-slug="salon-website-design-chandigarh-mohali"] .b-post-head {background:linear-gradient(175deg,#f7f4eb,#e2e9d9)}
+body[data-slug="salon-website-design-chandigarh-mohali"] .b-post-head .b-cat {background:#e2e9d9;color:#246343}
+body[data-slug="salon-website-design-chandigarh-mohali"] .b-post-head .b-cat:hover {background:#d5dfce;color:#203c30}
+body[data-slug="salon-website-design-chandigarh-mohali"] .b-toc a.active {color:#246343;border-color:#246343}
+.salon-guide {--teal:#246343;--dark-teal:#203c30;--mint:#faf8f1;--line:#d5dfce;color:#343c38}
+.b-prose .salon-guide > *+* {margin-top:1.1em}
+.b-prose .salon-guide > h2 {margin-top:1.9em}
+.salon-guide a {color:var(--teal);text-decoration-color:#3b8060}
+.salon-guide .answer {background:var(--mint);border:1px solid #d5dfce;border-left:4px solid #246343;padding:clamp(20px,3vw,28px);border-radius:12px}
+.salon-guide .answer strong {display:block;color:#203c30;font-size:1.18em;line-height:1.45;margin-bottom:.65em}
+.salon-guide blockquote {background:#f7f4eb;border-left:4px solid #246343;color:#203c30;font-style:normal}
+.salon-guide .table-wrap {max-width:100%;overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+.salon-guide table {border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;text-align:left}
+.salon-guide table caption {background:#faf8f1;text-align:left;padding:14px 16px;font-size:15px;font-weight:600;color:#203c30}
+.salon-guide table :is(th,td) {padding:13px 14px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word;text-align:left}
+.salon-guide table thead {background:#203c30;color:#fff}
+.salon-guide tbody tr:nth-child(even) {background:#faf8f1}
+.salon-guide tbody tr:last-child :is(th,td) {border-bottom:0}
+.salon-guide table tbody th {font-weight:600;color:#203c30}
+.salon-guide .small {font-size:14px;color:#4b6152}
+.salon-guide .plan-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.salon-guide .plan {display:flex;flex-direction:column;border:1px solid #d5dfce;border-radius:14px;background:#faf8f1;padding:clamp(12px,1.5vw,20px);min-width:0}
+.salon-guide .plan h3 {margin:0 0 10px;color:#246343;font-size:16px}
+.salon-guide .plan-price {font-size:12px;line-height:1.45}
+.salon-guide .plan-price strong {font-size:clamp(19px,1.8vw,25px);font-weight:700;letter-spacing:-.04em}
+.salon-guide .annual {font-size:12px;line-height:1.5;color:#4b6152;margin-top:5px}
+.salon-guide .plan ul {margin:16px 0 12px;padding:12px 0 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6}
+.salon-guide .plan li {padding-left:17px;margin:.45em 0}
+.salon-guide .plan li::before {left:0;background:#246343;width:6px;height:6px}
+.salon-guide .plan-fit {font-size:13px;line-height:1.6;color:#4b6152;margin-bottom:14px}
+.salon-guide .plan-link {font-size:13px;font-weight:600;display:inline-block;margin-top:auto;padding:10px 0;line-height:1.5}
+.salon-guide .pricing-terms {font-size:13px;line-height:1.7;color:#4b6152}
+.salon-guide .final-cta {background:linear-gradient(120deg,#203c30,#246343);color:#f0fff7;border-radius:17px;padding:clamp(22px,3vw,36px);margin:2em 0 .5em}
+.salon-guide .final-cta h2 {color:#fff;margin:0 0 .65em}
+.salon-guide .final-cta p {color:#f0fff7}
+.salon-guide .cta-button {display:inline-flex;justify-content:center;align-items:center;background:white;color:#246343;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;line-height:1.5;min-height:44px;padding:13px 18px;margin-top:18px;text-align:center}
+.salon-guide .cta-button:hover {background:#e2e9d9}
+.salon-guide a:focus-visible {outline:3px solid #246343;outline-offset:4px}
+.salon-guide .final-cta a:focus-visible {outline-color:#fff}
+@media(max-width:1120px) and (min-width:961px) {.salon-guide .plan-grid{grid-template-columns:1fr}}
+@media(max-width:720px) {.salon-guide .plan-grid{grid-template-columns:1fr}.salon-guide .plan{padding:20px}.salon-guide .plan-price strong{font-size:25px}.salon-guide .plan-fit{margin-bottom:0}}
+@media(max-width:580px){
+ .salon-guide table,.salon-guide table caption,.salon-guide tbody,.salon-guide tr,.salon-guide th,.salon-guide td {display:block;width:100%}
+ .salon-guide thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .salon-guide tbody tr {padding:12px 14px;border-top:1px solid var(--line)}
+ .salon-guide tbody :is(th,td) {padding:5px 0;border:0}
+ .salon-guide tbody :is(th,td)::before {content:attr(data-label);display:block;font-weight:600;font-size:12px;color:#246343}
+ .salon-guide tbody td:first-child {font-weight:600}
+ .salon-guide .cta-button {width:100%}
+}
+
+.salon-guide ul li::before{background:#246343}
+.salon-guide .plan-price strong{white-space:nowrap}
+.salon-guide .final-cta .cta-button{color:#246343}

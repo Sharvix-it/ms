@@ -32,6 +32,8 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 | instagram-price-replies.html | Instagram marketing for furniture stores | Replies to custom furniture price questions, quote examples and a four-week showroom post plan |
 | business-move-social-media.html | How to announce a business move on social media | Facebook and Instagram relocation captions, existing orders, moving-week calendar and replies |
 | digital-marketing-for-coaching-institutes-2027.html | Digital marketing for coaching institutes in 2027 | course page design, local SEO, admission content calendar, qualification and marketing packages |
+| interior-designer-website-chandigarh-mohali.html | website design for interior designers in Chandigarh and Mohali | interior designer website design Chandigarh, interior design portfolio website Mohali, interior design social media marketing, modular kitchen website design, website packages for interior designers |
+| salon-website-design-chandigarh-mohali.html | salon website design in Chandigarh and Mohali | salon website design Chandigarh, beauty salon website Mohali, salon appointment enquiry website, social media marketing for salons, salon website monthly package |
 
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
