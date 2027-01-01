@@ -81,6 +81,10 @@
         token.value = '';
         finish();
         if (response.success) {
+            // Never count attempts, failures, or unsolicited thank-you-page visits.
+            if (response.duplicate !== true && window.msAnalytics) {
+                try { window.msAnalytics.confirmEnquiry(); } catch (_) { /* Enquiry delivery never depends on analytics. */ }
+            }
             show('Thank you! Your enquiry has been submitted. Redirecting…','success');
             window.location.assign('contact-thank-you.html');
         } else {

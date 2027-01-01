@@ -1,0 +1,9 @@
+.ms-analytics-preferences{position:fixed;left:18px;bottom:18px;z-index:2000;width:min(355px,calc(100vw - 36px));background:#fff;color:#142533;border:1px solid #cbd9df;border-radius:12px;box-shadow:0 12px 35px rgba(9,18,34,.16);padding:16px;font-family:inherit;font-size:13px;line-height:1.55;text-align:left}
+.ms-analytics-preferences[hidden]{display:none!important}
+.ms-analytics-preferences h2{font-size:16px!important;line-height:1.35!important;margin:0 0 6px!important;color:#142533!important;letter-spacing:normal!important;font-weight:700}
+.ms-analytics-preferences p{font-size:13px!important;margin:0 0 12px!important;line-height:1.55!important;color:#364d5a!important}
+.ms-analytics-preferences a{color:#07584f!important;text-decoration:underline}
+.ms-analytics-actions{display:flex;gap:8px}
+.ms-analytics-actions button{flex:1;border:1px solid #07584f;border-radius:7px;background:#fff;color:#07584f;padding:9px 10px;font-family:inherit;font-size:12px;font-weight:600;line-height:1.4;cursor:pointer}
+.ms-analytics-actions button:hover,.ms-analytics-actions button:focus-visible{outline:2px solid #07584f;outline-offset:2px;background:#e8f4f0}
+@media(max-width:600px){.ms-analytics-preferences{left:12px;bottom:78px;width:calc(100% - 24px);max-width:355px}}
