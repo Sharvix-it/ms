@@ -107,3 +107,58 @@ body[data-slug="salon-website-design-chandigarh-mohali"] .b-toc a.active {color:
 .salon-guide ul li::before{background:#153c5e}
 .salon-guide .plan-price strong{white-space:nowrap}
 .salon-guide .final-cta .cta-button{color:#153c5e}
+
+/* Restaurant and gym guides use the shared responsive article layout. */
+.industry-guide {--teal:#153c5e;--dark-teal:#0e263e;--mint:#eff7fc;--line:#c2def5;color:#112f4b}
+.b-prose .industry-guide > *+* {margin-top:1.1em}
+.b-prose .industry-guide > h2 {margin-top:1.9em}
+.industry-guide a {color:var(--teal);text-decoration-color:#1b5385}
+.industry-guide .answer {background:var(--mint);border:1px solid #c2def5;border-left:4px solid #153c5e;padding:clamp(20px,3vw,28px);border-radius:12px}
+.industry-guide .answer strong {display:block;color:#0e263e;font-size:1.18em;line-height:1.45;margin-bottom:.65em}
+.industry-guide blockquote {background:#e9f3fb;border-left:4px solid #153c5e;color:#0e263e;font-style:normal}
+.industry-guide .table-wrap {max-width:100%;overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+.industry-guide table {border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;text-align:left}
+.industry-guide table caption {background:#eff7fc;text-align:left;padding:14px 16px;font-size:15px;font-weight:600;color:#0e263e}
+.industry-guide table :is(th,td) {padding:13px 14px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word;text-align:left}
+.industry-guide table thead {background:#0e263e;color:#fff}
+.industry-guide tbody tr:nth-child(even) {background:#eff7fc}
+.industry-guide tbody tr:last-child :is(th,td) {border-bottom:0}
+.industry-guide table tbody th {font-weight:600;color:#0e263e}
+.industry-guide .small {font-size:14px;color:#1a4e7c}
+.industry-guide .plan-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.industry-guide .plan {display:flex;flex-direction:column;border:1px solid #c2def5;border-radius:14px;background:#eff7fc;padding:clamp(12px,1.5vw,20px);min-width:0}
+.industry-guide .plan h3 {margin:0 0 10px;color:#153c5e;font-size:16px}
+.industry-guide .plan-price {font-size:12px;line-height:1.45}
+.industry-guide .plan-price strong {font-size:clamp(19px,1.8vw,25px);font-weight:700;letter-spacing:-.04em}
+.industry-guide .annual {font-size:12px;line-height:1.5;color:#1a4e7c;margin-top:5px}
+.industry-guide .plan ul {margin:16px 0 12px;padding:12px 0 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6}
+.industry-guide .plan li {padding-left:17px;margin:.45em 0}
+.industry-guide .plan li::before {left:0;background:#153c5e;width:6px;height:6px}
+.industry-guide .plan-fit {font-size:13px;line-height:1.6;color:#1a4e7c;margin-bottom:14px}
+.industry-guide .plan-link {font-size:13px;font-weight:600;display:inline-block;margin-top:auto;padding:10px 0;line-height:1.5}
+.industry-guide .pricing-terms {font-size:13px;line-height:1.7;color:#1a4e7c}
+.industry-guide .final-cta {background:linear-gradient(120deg,#0e263e,#153c5e);color:#f2f8fd;border-radius:17px;padding:clamp(22px,3vw,36px);margin:2em 0 .5em}
+.industry-guide .final-cta h2 {color:#fff;margin:0 0 .65em}
+.industry-guide .final-cta p {color:#f2f8fd}
+.industry-guide .cta-button {display:inline-flex;justify-content:center;align-items:center;background:white;color:#153c5e;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;line-height:1.5;min-height:44px;padding:13px 18px;margin-top:18px;text-align:center}
+.industry-guide .cta-button:hover {background:#d4e6f6}
+.industry-guide a:focus-visible {outline:3px solid #153c5e;outline-offset:4px}
+.industry-guide .final-cta a:focus-visible {outline-color:#fff}
+@media(max-width:1120px) and (min-width:961px) {.industry-guide .plan-grid{grid-template-columns:1fr}}
+@media(max-width:720px) {.industry-guide .plan-grid{grid-template-columns:1fr}.industry-guide .plan{padding:20px}.industry-guide .plan-price strong{font-size:25px}.industry-guide .plan-fit{margin-bottom:0}}
+@media(max-width:580px){
+ .industry-guide table,.industry-guide table caption,.industry-guide tbody,.industry-guide tr,.industry-guide th,.industry-guide td {display:block;width:100%}
+ .industry-guide thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .industry-guide tbody tr {padding:12px 14px;border-top:1px solid var(--line)}
+ .industry-guide tbody :is(th,td) {padding:5px 0;border:0}
+ .industry-guide tbody :is(th,td)::before {content:attr(data-label);display:block;font-weight:600;font-size:12px;color:#153c5e}
+ .industry-guide tbody td:first-child {font-weight:600}
+ .industry-guide .cta-button {width:100%}
+}
+
+.industry-guide ul li::before{background:#153c5e}
+.industry-guide .plan-price strong{white-space:nowrap}
+.industry-guide .final-cta .cta-button{color:#153c5e}
+
+body:is([data-slug="restaurant-website-design-chandigarh-mohali"],[data-slug="gym-website-design-chandigarh-mohali-panchkula"]) .b-post-head {background:linear-gradient(175deg,#e9f3fb,#d4e6f6)}
+.industry-guide table td {overflow-wrap:anywhere}

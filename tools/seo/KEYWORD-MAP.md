@@ -37,6 +37,9 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 
 | happy-new-year-2027-tricity-business-growth.html | 2027 digital marketing plan for Tri-City businesses | New Year small business website checklist, website redesign and local SEO decisions, Chandigarh Mohali Panchkula lead generation, choosing monthly or one-time support |
 
+| restaurant-website-design-chandigarh-mohali.html | Restaurant website design in Chandigarh and Mohali | Mobile restaurant menus, table requests, online order pathways, café website pricing and restaurant social media |
+| gym-website-design-chandigarh-mohali-panchkula.html | Gym website design in Chandigarh, Mohali and Panchkula | Membership comparison, class schedules, trial enquiries, fitness studio website and social media packages |
+
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
 - Add new static blog pages to the blog index, blog data and sitemap; retain static links when enhancing with JavaScript.
